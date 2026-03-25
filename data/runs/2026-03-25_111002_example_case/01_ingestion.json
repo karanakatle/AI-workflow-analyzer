@@ -1,0 +1,34 @@
+{
+  "workflow_set_id": "example_case",
+  "input_folder": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case",
+  "documents": [
+    {
+      "document_id": "atm_flow",
+      "file_name": "atm_flow.pdf",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+      "page_count": 1,
+      "detected_type": "scanned_or_image_pdf",
+      "ingestion_timestamp": "2026-03-25T05:40:02.547566+00:00",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_type": "unknown"
+        }
+      ]
+    },
+    {
+      "document_id": "lockbox_flow",
+      "file_name": "lockbox_flow.pdf",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+      "page_count": 1,
+      "detected_type": "text_pdf",
+      "ingestion_timestamp": "2026-03-25T05:40:02.547566+00:00",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_type": "unknown"
+        }
+      ]
+    }
+  ]
+}

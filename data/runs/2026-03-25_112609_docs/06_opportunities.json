@@ -1,0 +1,88 @@
+{
+  "opportunities": [
+    {
+      "title": "Agent-Assisted Manual Review Triage",
+      "problem": "Manual validation and review work appears in multiple workflow stages.",
+      "proposal": "Use a classification and triage agent to pre-sort routine items, surface only ambiguous cases to a human, and produce evidence-backed review notes.",
+      "agent_type": "Classification Agent",
+      "category": "Easy + High ROI + Low Risk",
+      "risk": "Low",
+      "mitigation": [
+        "Keep a human approval gate for low-confidence cases.",
+        "Log all triage reasons for audit."
+      ],
+      "confidence": 0.79,
+      "assumptions": [
+        "Manual review volume is material enough that partial triage will save analyst time."
+      ],
+      "linked_steps": [
+        "Check Is Validated/ | Processed Through",
+        "Customer Reviews Current Balance And Expected",
+        "Customer Reviews Current |... ._.",
+        "Customer Reviews The Checks I Customer",
+        "Guidelines/ Verifications Note: Deposit Summary Helps"
+      ],
+      "roi_driver": "Reduced analyst review effort and faster exception handling.",
+      "roi_score": 0.84,
+      "ease_score": 0.82,
+      "risk_score": 0.8,
+      "final_weighted_score": 0.82
+    },
+    {
+      "title": "Workflow Routing and Reconciliation Copilot",
+      "problem": "Repeated or duplicated steps suggest handoff and reconciliation overhead across the workflow.",
+      "proposal": "Introduce a routing and reconciliation agent that compares case context, maps it to the canonical flow, and flags duplicate processing or missing transitions.",
+      "agent_type": "Routing/Reconciliation Agent",
+      "category": "Hard + High ROI + Low Risk",
+      "risk": "Medium",
+      "mitigation": [
+        "Start with recommendation-only mode.",
+        "Require human approval before changing downstream routing."
+      ],
+      "confidence": 0.71,
+      "assumptions": [
+        "Duplicate activities represent real rework rather than documentation repetition."
+      ],
+      "linked_steps": [
+        "ATM",
+        "This Only Covers Customer Using Chase",
+        "Card (Or Mobile Version Of Debit"
+      ],
+      "roi_driver": "Lower rework and reduced cycle time across shared-core modules.",
+      "roi_score": 0.88,
+      "ease_score": 0.55,
+      "risk_score": 0.76,
+      "final_weighted_score": 0.75
+    },
+    {
+      "title": "Autonomous Decisioning on High-Risk Financial Steps",
+      "problem": "Some stages touch fraud, clearing, posting, or other financially sensitive decisions.",
+      "proposal": "Use AI to make or bypass decisions directly in high-risk financial steps without mandatory human oversight.",
+      "agent_type": "Autonomous Decision Agent",
+      "category": "High Risk",
+      "risk": "High",
+      "mitigation": [
+        "Do not recommend for pilot without strict governance.",
+        "Keep human approval and rollback controls if explored at all."
+      ],
+      "confidence": 0.64,
+      "assumptions": [
+        "Decision boundaries are well enough understood to automate.",
+        "Downstream financial controls can absorb model errors."
+      ],
+      "linked_steps": [
+        "1 Vpc To Oerform A2Ia Fraud",
+        "Aia Fraud Analytics: A Function |",
+        "Te : Yp Memo Posting |"
+      ],
+      "roi_driver": "Potentially large cycle-time reduction, but with outsized downside risk.",
+      "roi_score": 0.72,
+      "ease_score": 0.32,
+      "risk_score": 0.24,
+      "final_weighted_score": 0.5
+    }
+  ],
+  "review_notes": [
+    "Recommendations are heuristic in v1 and should be refined after reviewing low-confidence source items."
+  ]
+}

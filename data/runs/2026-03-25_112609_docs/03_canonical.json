@@ -1,0 +1,2079 @@
+{
+  "canonical_entities": {
+    "systems": [
+      "ATM",
+      "Fraud",
+      "Image",
+      "Posting"
+    ],
+    "actions": [
+      "post",
+      "review",
+      "validate"
+    ],
+    "channels": [
+      "ATM"
+    ],
+    "objects": [
+      "check",
+      "deposit",
+      "image"
+    ]
+  },
+  "canonical_steps": [
+    {
+      "canonical_step": "ATM",
+      "variants": [
+        ". * ATM Process Flow_EndtoEnd_v1.0 x +",
+        ": ATM Channel",
+        "ATM. Foreign cards or Chase Credit Cards",
+        "Customer Goes to ATM and | Captures, MICR i",
+        "Insert checks in ATM machine and information of account ; 2. fea date .",
+        "Note: ATM is SDP(or Self Directed a Capture icin \u2014_. mage, Front and Back image, JPEG 3",
+        "ta} ATM Process Flow Endtofnd.v1.0 x |"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.92,
+      "first_seen_order": 0
+    },
+    {
+      "canonical_step": "This Only Covers Customer Using Chase",
+      "variants": [
+        "This Only covers customer using chase debit k"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 1
+    },
+    {
+      "canonical_step": "Card (Or Mobile Version Of Debit",
+      "variants": [
+        "card (or Mobile version of debit card}at Chase"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 2
+    },
+    {
+      "canonical_step": "\u2014 Don'T Have \u2018Deposit\u2019 Option Displayed",
+      "variants": [
+        "\u2014 don't have \u2018Deposit\u2019 option displayed at the mata a Note: Customer navigates the"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 3
+    },
+    {
+      "canonical_step": "\u00a9 Navigate Menu Insert Checks Validates",
+      "variants": [
+        "\u00a9 Navigate Menu Insert Checks Validates Identity"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 4
+    },
+    {
+      "canonical_step": "I, Customer Selects The Choice :",
+      "variants": [
+        "i, Customer selects the choice :"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 5
+    },
+    {
+      "canonical_step": "Vy) Le Customer Enters Pin To",
+      "variants": [
+        "VY) Le Customer Enters Pin to of depositing check by a Customer revie"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 6
+    },
+    {
+      "canonical_step": "\u2014 ' Validates The Identity Selecting",
+      "variants": [
+        "\u2014 ' validates the identity selecting \u2018Deposit\u2019 followed a see and informats i"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 7
+    },
+    {
+      "canonical_step": "Pa Ar Ss Os Mote: Captures",
+      "variants": [
+        "pA aR Ss Os Mote: Captures Slack and White"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 8
+    },
+    {
+      "canonical_step": "Platform) I.E. S/Wperformsthe | | 0",
+      "variants": [
+        "Platform) i.e. S/Wperformsthe | | 0 Ste mage, Grey Scale image"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 9
+    },
+    {
+      "canonical_step": "7 Aie Payment Float :",
+      "variants": [
+        "7 aie Payment Float :"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 10
+    },
+    {
+      "canonical_step": "An Ss Ep Ee A Acti",
+      "variants": [
+        "an Ss EP ee a acti"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 11
+    },
+    {
+      "canonical_step": "\u2014 | Ae Ee Ee Ei",
+      "variants": [
+        "\u2014 | ae ee ee ei CARLAR Process ' 5 Holds and Funct"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 12
+    },
+    {
+      "canonical_step": "Tc Bae Eee A I |",
+      "variants": [
+        "tC Bae eee a i | eee Lannaannnnaay"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 13
+    },
+    {
+      "canonical_step": "Inserts Card | De Ee Se",
+      "variants": [
+        "inserts Card | De ee Se af"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 14
+    },
+    {
+      "canonical_step": "| ; Ttem Origination Notification |",
+      "variants": [
+        "| ; ttem Origination Notification |"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 15
+    },
+    {
+      "canonical_step": "\u00a9 Occurs Le. Fire And Forget",
+      "variants": [
+        "\u00a9 occurs Le. Fire and forget call to :"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 16
+    },
+    {
+      "canonical_step": "Ee ~ \u2018 T \u2019 To",
+      "variants": [
+        "ee ~ \u2018 t \u2019 to perform A2IA fraud"
+      ],
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 17
+    },
+    {
+      "canonical_step": "Mee Vy Drew Vy | Ay",
+      "variants": [
+        "mee Vy Drew vy | AY"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 18
+    },
+    {
+      "canonical_step": "Incase Of Incorrect Info",
+      "variants": [
+        "Incase of Incorrect Info"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 19
+    },
+    {
+      "canonical_step": "Customer Do Have The Provision Of",
+      "variants": [
+        "Customer do have the provision of changing details"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 20
+    },
+    {
+      "canonical_step": "Customer Reviews Current Balance And Expected",
+      "variants": [
+        "Customer reviews current balance and expected balance"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 21
+    },
+    {
+      "canonical_step": "Note: Review The Number Of Checks",
+      "variants": [
+        "Note: Review the number of checks and total amount to be |"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 22
+    },
+    {
+      "canonical_step": "Customer Receives Successful Notification Of Deposit",
+      "variants": [
+        "Customer receives successful notification of Deposit"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 23
+    },
+    {
+      "canonical_step": "Deposited.",
+      "variants": [
+        "deposited."
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 24
+    },
+    {
+      "canonical_step": "\u2018 \u2014 \u2014 | Note: Deposit",
+      "variants": [
+        "\u2018 \u2014 \u2014 | Note: Deposit Summary helps |"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 25
+    },
+    {
+      "canonical_step": "Customer Reviews The Checks I Customer",
+      "variants": [
+        "Customer reviews the checks i customer to know below details:"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 26
+    },
+    {
+      "canonical_step": ", Ee Ea Ee Et 1.",
+      "variants": [
+        ", ee ea ee et 1. Deposit Account"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 27
+    },
+    {
+      "canonical_step": "Number 3. Available Balance Cust Ea",
+      "variants": [
+        "number 3. Available Balance Cust ea Piao"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 28
+    },
+    {
+      "canonical_step": "&: Expected Balance: A A -\u2014\u2014",
+      "variants": [
+        "&: Expected balance: a a -\u2014\u2014 a ee \u2014"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 29
+    },
+    {
+      "canonical_step": "Balance And Expected Daiance| I :Ncesgnsensssssi",
+      "variants": [
+        "balance and expected daiance| i :ncesgnsensSSSSI SIE"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 30
+    },
+    {
+      "canonical_step": "Ppe. Oe , Note: Captures Black",
+      "variants": [
+        "PPE. oe , Note: Captures Black and White iota bes be Pak ecteal: eatesChadedseee tc ce"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 31
+    },
+    {
+      "canonical_step": "Whe Analysis A Grey Scale) Build",
+      "variants": [
+        "whe Analysis a Grey scale) Build XME ~~ wansaction dates, and routingnumber,"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 32
+    },
+    {
+      "canonical_step": "\\ 7 , | A Preece",
+      "variants": [
+        "\\ 7 , | a PREECE Memo Posting | ' peer pr"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 33
+    },
+    {
+      "canonical_step": "Sss A) Se Ss Ae '",
+      "variants": [
+        "sss a) Se SS ae ' paras amount"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 34
+    },
+    {
+      "canonical_step": "Lss Eee : I",
+      "variants": [
+        "LSS eee : I"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 35
+    },
+    {
+      "canonical_step": "| | ; V . \u2019",
+      "variants": [
+        "| | ; v . \u2019 ! Virtual Processine Center (V"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 36
+    },
+    {
+      "canonical_step": "Aia Fraud Analytics: A Function |",
+      "variants": [
+        "AIA Fraud Analytics: A function | >\u00bb a"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 37
+    },
+    {
+      "canonical_step": "\" Eccurs Le. Fire And Forget",
+      "variants": [
+        "\" eccurs Le. Fire and forget call to : ' \u2018 ilones"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 38
+    },
+    {
+      "canonical_step": "1 Vpc To Oerform A2Ia Fraud",
+      "variants": [
+        "1 VPC to oerform A2IA fraud 4 :"
+      ],
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 39
+    },
+    {
+      "canonical_step": "\u2014\u2014\u2014\u2014\u2014 I Notification",
+      "variants": [
+        "\u2014\u2014\u2014\u2014\u2014 i Notification"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 40
+    },
+    {
+      "canonical_step": "Incase Of Incorrect Inf",
+      "variants": [
+        "Incase of Incorrect Inf"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 41
+    },
+    {
+      "canonical_step": "A Customer Do Have The Provision",
+      "variants": [
+        "a Customer do have the provision of changing details |"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 42
+    },
+    {
+      "canonical_step": "Check Is Validated/ | Processed Through",
+      "variants": [
+        "Check is validated/ | processed through JPAC"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 43
+    },
+    {
+      "canonical_step": "Guidelines/ Verifications Note: Deposit Summary Helps",
+      "variants": [
+        "Guidelines/ Verifications Note: Deposit Summary helps"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 44
+    },
+    {
+      "canonical_step": "Heck Customer To Know Below Details:",
+      "variants": [
+        "heck customer to know below details:"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 45
+    },
+    {
+      "canonical_step": "| Pean Oo 1. Depasit Account",
+      "variants": [
+        "| pean oo 1. Depasit Account |"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 46
+    },
+    {
+      "canonical_step": "2. Receiving Date X 3. Available",
+      "variants": [
+        "2. Receiving date x 3. Available Balance |"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 47
+    },
+    {
+      "canonical_step": "Customer Reviews Current |... ._.",
+      "variants": [
+        "Customer reviews current |... ._."
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 48
+    },
+    {
+      "canonical_step": "Balance And Expected Balance",
+      "variants": [
+        "balance and expected balance"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 49
+    },
+    {
+      "canonical_step": ". Oe Customer Confirmson | Updated",
+      "variants": [
+        ". oe Customer confirmson | updated balance"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 50
+    },
+    {
+      "canonical_step": "Data To Be Extracted:",
+      "variants": [
+        "Data to be Extracted:"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 51
+    },
+    {
+      "canonical_step": "For Each Check Debit Details Extracted",
+      "variants": [
+        "For each Check Debit details extracted out of"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 52
+    },
+    {
+      "canonical_step": "Theck: Ocr Amount Score, Micr Line,",
+      "variants": [
+        "theck: OCR amount score, MICR line, MICR score"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 53
+    },
+    {
+      "canonical_step": "Note: Check Data Such As Xml",
+      "variants": [
+        "Note: Check data such as XML file that"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 54
+    },
+    {
+      "canonical_step": "Contains Transaction Details Of The Checks,",
+      "variants": [
+        "contains transaction details of the checks,"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 55
+    },
+    {
+      "canonical_step": "1. Depositor Information: Account Ve",
+      "variants": [
+        "1. Depositor information: Account ve"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 56
+    },
+    {
+      "canonical_step": "| \u2018 : (Front And Back",
+      "variants": [
+        "| \u2018 : (front and back images)"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 57
+    },
+    {
+      "canonical_step": "La Ent Number, Bank Details, Deposit",
+      "variants": [
+        "La ent number, Bank details, deposit amount and"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 58
+    },
+    {
+      "canonical_step": "One! Build Xml Ot Transaction Dates,",
+      "variants": [
+        "one! Build XML ot transaction dates, and routing number,"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 59
+    },
+    {
+      "canonical_step": "A \\J~\u2019 Deposited Anus Dda Debits.",
+      "variants": [
+        "a \\j~\u2019 deposited anus DDA debits. ."
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 60
+    },
+    {
+      "canonical_step": "Te : Yp Memo Posting |",
+      "variants": [
+        "te : yp Memo Posting | 2. For each Check Debit details extracted"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 61
+    },
+    {
+      "canonical_step": "_ Ea 7 | A Out",
+      "variants": [
+        "_ Ea 7 | a out of check: OCR amount score, MICR"
+      ],
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ],
+      "confidence": 0.72,
+      "first_seen_order": 62
+    }
+  ],
+  "mappings": [
+    {
+      "original": ". * ATM Process Flow_EndtoEnd_v1.0 x +",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "This Only covers customer using chase debit k",
+      "mapped_to": "This Only Covers Customer Using Chase",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "card (or Mobile version of debit card}at Chase",
+      "mapped_to": "Card (Or Mobile Version Of Debit",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "ATM. Foreign cards or Chase Credit Cards",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": ": ATM Channel",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u2014 don't have \u2018Deposit\u2019 option displayed at the mata a Note: Customer navigates the",
+      "mapped_to": "\u2014 Don'T Have \u2018Deposit\u2019 Option Displayed",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u00a9 Navigate Menu Insert Checks Validates Identity",
+      "mapped_to": "\u00a9 Navigate Menu Insert Checks Validates",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "i, Customer selects the choice :",
+      "mapped_to": "I, Customer Selects The Choice :",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "VY) Le Customer Enters Pin to of depositing check by a Customer revie",
+      "mapped_to": "Vy) Le Customer Enters Pin To",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u2014 ' validates the identity selecting \u2018Deposit\u2019 followed a see and informats i",
+      "mapped_to": "\u2014 ' Validates The Identity Selecting",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "pA aR Ss Os Mote: Captures Slack and White",
+      "mapped_to": "Pa Ar Ss Os Mote: Captures",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Note: ATM is SDP(or Self Directed a Capture icin \u2014_. mage, Front and Back image, JPEG 3",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Platform) i.e. S/Wperformsthe | | 0 Ste mage, Grey Scale image",
+      "mapped_to": "Platform) I.E. S/Wperformsthe | | 0",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "7 aie Payment Float :",
+      "mapped_to": "7 Aie Payment Float :",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "an Ss EP ee a acti",
+      "mapped_to": "An Ss Ep Ee A Acti",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u2014 | ae ee ee ei CARLAR Process ' 5 Holds and Funct",
+      "mapped_to": "\u2014 | Ae Ee Ee Ei",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "tC Bae eee a i | eee Lannaannnnaay",
+      "mapped_to": "Tc Bae Eee A I |",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer Goes to ATM and | Captures, MICR i",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "inserts Card | De ee Se af",
+      "mapped_to": "Inserts Card | De Ee Se",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "| ; ttem Origination Notification |",
+      "mapped_to": "| ; Ttem Origination Notification |",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u00a9 occurs Le. Fire and forget call to :",
+      "mapped_to": "\u00a9 Occurs Le. Fire And Forget",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "ee ~ \u2018 t \u2019 to perform A2IA fraud",
+      "mapped_to": "Ee ~ \u2018 T \u2019 To",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+        "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "ta} ATM Process Flow Endtofnd.v1.0 x |",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "mee Vy Drew vy | AY",
+      "mapped_to": "Mee Vy Drew Vy | Ay",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Incase of Incorrect Info",
+      "mapped_to": "Incase Of Incorrect Info",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer do have the provision of changing details",
+      "mapped_to": "Customer Do Have The Provision Of",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer reviews current balance and expected balance",
+      "mapped_to": "Customer Reviews Current Balance And Expected",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Note: Review the number of checks and total amount to be |",
+      "mapped_to": "Note: Review The Number Of Checks",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer receives successful notification of Deposit",
+      "mapped_to": "Customer Receives Successful Notification Of Deposit",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "deposited.",
+      "mapped_to": "Deposited.",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u2018 \u2014 \u2014 | Note: Deposit Summary helps |",
+      "mapped_to": "\u2018 \u2014 \u2014 | Note: Deposit",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer reviews the checks i customer to know below details:",
+      "mapped_to": "Customer Reviews The Checks I Customer",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": ", ee ea ee et 1. Deposit Account",
+      "mapped_to": ", Ee Ea Ee Et 1.",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Insert checks in ATM machine and information of account ; 2. fea date .",
+      "mapped_to": "ATM",
+      "confidence": 0.92,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "number 3. Available Balance Cust ea Piao",
+      "mapped_to": "Number 3. Available Balance Cust Ea",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "&: Expected balance: a a -\u2014\u2014 a ee \u2014",
+      "mapped_to": "&: Expected Balance: A A -\u2014\u2014",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "balance and expected daiance| i :ncesgnsensSSSSI SIE",
+      "mapped_to": "Balance And Expected Daiance| I :Ncesgnsensssssi",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "PPE. oe , Note: Captures Black and White iota bes be Pak ecteal: eatesChadedseee tc ce",
+      "mapped_to": "Ppe. Oe , Note: Captures Black",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "whe Analysis a Grey scale) Build XME ~~ wansaction dates, and routingnumber,",
+      "mapped_to": "Whe Analysis A Grey Scale) Build",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\\ 7 , | a PREECE Memo Posting | ' peer pr",
+      "mapped_to": "\\ 7 , | A Preece",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "sss a) Se SS ae ' paras amount",
+      "mapped_to": "Sss A) Se Ss Ae '",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "LSS eee : I",
+      "mapped_to": "Lss Eee : I",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "| | ; v . \u2019 ! Virtual Processine Center (V",
+      "mapped_to": "| | ; V . \u2019",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "AIA Fraud Analytics: A function | >\u00bb a",
+      "mapped_to": "Aia Fraud Analytics: A Function |",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\" eccurs Le. Fire and forget call to : ' \u2018 ilones",
+      "mapped_to": "\" Eccurs Le. Fire And Forget",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "1 VPC to oerform A2IA fraud 4 :",
+      "mapped_to": "1 Vpc To Oerform A2Ia Fraud",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+        "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "\u2014\u2014\u2014\u2014\u2014 i Notification",
+      "mapped_to": "\u2014\u2014\u2014\u2014\u2014 I Notification",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Incase of Incorrect Inf",
+      "mapped_to": "Incase Of Incorrect Inf",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "a Customer do have the provision of changing details |",
+      "mapped_to": "A Customer Do Have The Provision",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer reviews current balance and expected balance",
+      "mapped_to": "Customer Reviews Current Balance And Expected",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer receives successful notification of Deposit",
+      "mapped_to": "Customer Receives Successful Notification Of Deposit",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Check is validated/ | processed through JPAC",
+      "mapped_to": "Check Is Validated/ | Processed Through",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Guidelines/ Verifications Note: Deposit Summary helps",
+      "mapped_to": "Guidelines/ Verifications Note: Deposit Summary Helps",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "heck customer to know below details:",
+      "mapped_to": "Heck Customer To Know Below Details:",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "| pean oo 1. Depasit Account |",
+      "mapped_to": "| Pean Oo 1. Depasit Account",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "2. Receiving date x 3. Available Balance |",
+      "mapped_to": "2. Receiving Date X 3. Available",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Customer reviews current |... ._.",
+      "mapped_to": "Customer Reviews Current |... ._.",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "balance and expected balance",
+      "mapped_to": "Balance And Expected Balance",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": ". oe Customer confirmson | updated balance",
+      "mapped_to": ". Oe Customer Confirmson | Updated",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Data to be Extracted:",
+      "mapped_to": "Data To Be Extracted:",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "For each Check Debit details extracted out of",
+      "mapped_to": "For Each Check Debit Details Extracted",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "theck: OCR amount score, MICR line, MICR score",
+      "mapped_to": "Theck: Ocr Amount Score, Micr Line,",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "Note: Check data such as XML file that",
+      "mapped_to": "Note: Check Data Such As Xml",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "contains transaction details of the checks,",
+      "mapped_to": "Contains Transaction Details Of The Checks,",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "1. Depositor information: Account ve",
+      "mapped_to": "1. Depositor Information: Account Ve",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "| \u2018 : (front and back images)",
+      "mapped_to": "| \u2018 : (Front And Back",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "La ent number, Bank details, deposit amount and",
+      "mapped_to": "La Ent Number, Bank Details, Deposit",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "one! Build XML ot transaction dates, and routing number,",
+      "mapped_to": "One! Build Xml Ot Transaction Dates,",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "a \\j~\u2019 deposited anus DDA debits. .",
+      "mapped_to": "A \\J~\u2019 Deposited Anus Dda Debits.",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "te : yp Memo Posting | 2. For each Check Debit details extracted",
+      "mapped_to": "Te : Yp Memo Posting |",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    },
+    {
+      "original": "_ Ea 7 | a out of check: OCR amount score, MICR",
+      "mapped_to": "_ Ea 7 | A Out",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+        "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+        "page_number": 1,
+        "extraction_method": "tesseract_image_ocr"
+      }
+    }
+  ],
+  "conflicts": [
+    "Low-confidence canonical mapping for step: This Only Covers Customer Using Chase",
+    "Low-confidence canonical mapping for step: Card (Or Mobile Version Of Debit",
+    "Low-confidence canonical mapping for step: \u2014 Don'T Have \u2018Deposit\u2019 Option Displayed",
+    "Low-confidence canonical mapping for step: \u00a9 Navigate Menu Insert Checks Validates",
+    "Low-confidence canonical mapping for step: I, Customer Selects The Choice :",
+    "Low-confidence canonical mapping for step: Vy) Le Customer Enters Pin To",
+    "Low-confidence canonical mapping for step: \u2014 ' Validates The Identity Selecting",
+    "Low-confidence canonical mapping for step: Pa Ar Ss Os Mote: Captures",
+    "Low-confidence canonical mapping for step: Platform) I.E. S/Wperformsthe | | 0",
+    "Low-confidence canonical mapping for step: 7 Aie Payment Float :",
+    "Low-confidence canonical mapping for step: An Ss Ep Ee A Acti",
+    "Low-confidence canonical mapping for step: \u2014 | Ae Ee Ee Ei",
+    "Low-confidence canonical mapping for step: Tc Bae Eee A I |",
+    "Low-confidence canonical mapping for step: Inserts Card | De Ee Se",
+    "Low-confidence canonical mapping for step: | ; Ttem Origination Notification |",
+    "Low-confidence canonical mapping for step: \u00a9 Occurs Le. Fire And Forget",
+    "Low-confidence canonical mapping for step: Ee ~ \u2018 T \u2019 To",
+    "Low-confidence canonical mapping for step: Mee Vy Drew Vy | Ay",
+    "Low-confidence canonical mapping for step: Incase Of Incorrect Info",
+    "Low-confidence canonical mapping for step: Customer Do Have The Provision Of",
+    "Low-confidence canonical mapping for step: Customer Reviews Current Balance And Expected",
+    "Low-confidence canonical mapping for step: Note: Review The Number Of Checks",
+    "Low-confidence canonical mapping for step: Customer Receives Successful Notification Of Deposit",
+    "Low-confidence canonical mapping for step: Deposited.",
+    "Low-confidence canonical mapping for step: \u2018 \u2014 \u2014 | Note: Deposit",
+    "Low-confidence canonical mapping for step: Customer Reviews The Checks I Customer",
+    "Low-confidence canonical mapping for step: , Ee Ea Ee Et 1.",
+    "Low-confidence canonical mapping for step: Number 3. Available Balance Cust Ea",
+    "Low-confidence canonical mapping for step: &: Expected Balance: A A -\u2014\u2014",
+    "Low-confidence canonical mapping for step: Balance And Expected Daiance| I :Ncesgnsensssssi",
+    "Low-confidence canonical mapping for step: Ppe. Oe , Note: Captures Black",
+    "Low-confidence canonical mapping for step: Whe Analysis A Grey Scale) Build",
+    "Low-confidence canonical mapping for step: \\ 7 , | A Preece",
+    "Low-confidence canonical mapping for step: Sss A) Se Ss Ae '",
+    "Low-confidence canonical mapping for step: Lss Eee : I",
+    "Low-confidence canonical mapping for step: | | ; V . \u2019",
+    "Low-confidence canonical mapping for step: Aia Fraud Analytics: A Function |",
+    "Low-confidence canonical mapping for step: \" Eccurs Le. Fire And Forget",
+    "Low-confidence canonical mapping for step: 1 Vpc To Oerform A2Ia Fraud",
+    "Low-confidence canonical mapping for step: \u2014\u2014\u2014\u2014\u2014 I Notification",
+    "Low-confidence canonical mapping for step: Incase Of Incorrect Inf",
+    "Low-confidence canonical mapping for step: A Customer Do Have The Provision",
+    "Low-confidence canonical mapping for step: Check Is Validated/ | Processed Through",
+    "Low-confidence canonical mapping for step: Guidelines/ Verifications Note: Deposit Summary Helps",
+    "Low-confidence canonical mapping for step: Heck Customer To Know Below Details:",
+    "Low-confidence canonical mapping for step: | Pean Oo 1. Depasit Account",
+    "Low-confidence canonical mapping for step: 2. Receiving Date X 3. Available",
+    "Low-confidence canonical mapping for step: Customer Reviews Current |... ._.",
+    "Low-confidence canonical mapping for step: Balance And Expected Balance",
+    "Low-confidence canonical mapping for step: . Oe Customer Confirmson | Updated",
+    "Low-confidence canonical mapping for step: Data To Be Extracted:",
+    "Low-confidence canonical mapping for step: For Each Check Debit Details Extracted",
+    "Low-confidence canonical mapping for step: Theck: Ocr Amount Score, Micr Line,",
+    "Low-confidence canonical mapping for step: Note: Check Data Such As Xml",
+    "Low-confidence canonical mapping for step: Contains Transaction Details Of The Checks,",
+    "Low-confidence canonical mapping for step: 1. Depositor Information: Account Ve",
+    "Low-confidence canonical mapping for step: | \u2018 : (Front And Back",
+    "Low-confidence canonical mapping for step: La Ent Number, Bank Details, Deposit",
+    "Low-confidence canonical mapping for step: One! Build Xml Ot Transaction Dates,",
+    "Low-confidence canonical mapping for step: A \\J~\u2019 Deposited Anus Dda Debits.",
+    "Low-confidence canonical mapping for step: Te : Yp Memo Posting |",
+    "Low-confidence canonical mapping for step: _ Ea 7 | A Out"
+  ],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations."
+  ]
+}

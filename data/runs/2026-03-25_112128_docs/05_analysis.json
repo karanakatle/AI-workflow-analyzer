@@ -1,0 +1,17 @@
+{
+  "system_overview": "Needs review: Insufficient extracted steps to reconstruct a reliable flow.",
+  "key_stages": [],
+  "bottlenecks": [
+    "Source-document ambiguity may hide undocumented work or unclear handoffs."
+  ],
+  "duplicate_activities": [],
+  "manual_intervention_points": [],
+  "risk_touchpoints": [],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations.",
+    "Where source extraction quality was limited, the prototype preferred marking ambiguity over guessing."
+  ],
+  "inconsistencies": [
+    "Insufficient extracted steps to reconstruct a reliable flow."
+  ]
+}

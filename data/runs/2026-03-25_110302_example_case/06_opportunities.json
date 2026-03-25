@@ -1,0 +1,33 @@
+{
+  "opportunities": [
+    {
+      "title": "Workflow Routing and Reconciliation Copilot",
+      "problem": "Repeated or duplicated steps suggest handoff and reconciliation overhead across the workflow.",
+      "proposal": "Introduce a routing and reconciliation agent that compares case context, maps it to the canonical flow, and flags duplicate processing or missing transitions.",
+      "agent_type": "Routing/Reconciliation Agent",
+      "category": "Hard + High ROI + Low Risk",
+      "risk": "Medium",
+      "mitigation": [
+        "Start with recommendation-only mode.",
+        "Require human approval before changing downstream routing."
+      ],
+      "confidence": 0.71,
+      "assumptions": [
+        "Duplicate activities represent real rework rather than documentation repetition."
+      ],
+      "linked_steps": [
+        "90</Pdf:Producer> </Rdf:Description>",
+        "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+        "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>"
+      ],
+      "roi_driver": "Lower rework and reduced cycle time across shared-core modules.",
+      "roi_score": 0.88,
+      "ease_score": 0.55,
+      "risk_score": 0.76,
+      "final_weighted_score": 0.75
+    }
+  ],
+  "review_notes": [
+    "Recommendations are heuristic in v1 and should be refined after reviewing low-confidence source items."
+  ]
+}

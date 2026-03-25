@@ -1,0 +1,515 @@
+{
+  "nodes": [
+    {
+      "id": "l-line-micr-score",
+      "label": "! | L Line, Micr Score",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "7-a",
+      "label": "- \\ 7 , | A",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "0-x-go-wm",
+      "label": "0 X | Go Wm \u00a7",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "00-pdf-py-vow-o-m0-a-t",
+      "label": "00 Pdf Py Vow~- O|M0/A T",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "front-a",
+      "label": ": Front A",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "atm",
+      "label": "ATM",
+      "lane": "ATM",
+      "confidence": 0.92,
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "available-balance-cust-ea-piao",
+      "label": "Available Balance Cust Ea Piao &:",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "available-balance-customer-reviews-current",
+      "label": "Available Balance | Customer Reviews Current",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "balance-and-expected-balance-4",
+      "label": "Balance And Expected Balance 4",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "depasit-account-2",
+      "label": "Depasit Account | 2",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "depositor-information-account-ve",
+      "label": "Depositor Information: Account Ve | \u2018",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "id": "expected-bal-pu-ae-3",
+      "label": "Expected Bal Pu | Ae 3",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "l-line-micr-score",
+      "target": "7-a",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "7-a",
+      "target": "0-x-go-wm",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "0-x-go-wm",
+      "target": "00-pdf-py-vow-o-m0-a-t",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "00-pdf-py-vow-o-m0-a-t",
+      "target": "front-a",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "front-a",
+      "target": "atm",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "atm",
+      "target": "available-balance-cust-ea-piao",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+          "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "available-balance-cust-ea-piao",
+      "target": "available-balance-customer-reviews-current",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+          "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "available-balance-customer-reviews-current",
+      "target": "balance-and-expected-balance-4",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "balance-and-expected-balance-4",
+      "target": "depasit-account-2",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "depasit-account-2",
+      "target": "depositor-information-account-ve",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    },
+    {
+      "source": "depositor-information-account-ve",
+      "target": "expected-bal-pu-ae-3",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        },
+        {
+          "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+          "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+          "page_number": 1,
+          "extraction_method": "tesseract_image_ocr"
+        }
+      ]
+    }
+  ],
+  "subflows": [
+    {
+      "name": "ATM",
+      "steps": [
+        "ATM"
+      ]
+    },
+    {
+      "name": "Process",
+      "steps": [
+        "! | L Line, Micr Score",
+        "- \\ 7 , | A",
+        "0 X | Go Wm \u00a7",
+        "00 Pdf Py Vow~- O|M0/A T",
+        ": Front A",
+        "Available Balance Cust Ea Piao &:",
+        "Available Balance | Customer Reviews Current",
+        "Balance And Expected Balance 4",
+        "Depasit Account | 2",
+        "Depositor Information: Account Ve | \u2018",
+        "Expected Bal Pu | Ae 3"
+      ]
+    }
+  ],
+  "unresolved_links": [
+    "Some normalized steps have low-confidence mappings and may need manual edge review."
+  ],
+  "paths": [
+    [
+      "! | L Line, Micr Score",
+      "- \\ 7 , | A",
+      "0 X | Go Wm \u00a7",
+      "00 Pdf Py Vow~- O|M0/A T",
+      ": Front A",
+      "ATM",
+      "Available Balance Cust Ea Piao &:",
+      "Available Balance | Customer Reviews Current",
+      "Balance And Expected Balance 4",
+      "Depasit Account | 2",
+      "Depositor Information: Account Ve | \u2018",
+      "Expected Bal Pu | Ae 3"
+    ]
+  ],
+  "mermaid": "flowchart TD\n    l-line-micr-score[! | L Line, Micr Score]\n    7-a[- \\ 7 , | A]\n    0-x-go-wm[0 X | Go Wm \u00a7]\n    00-pdf-py-vow-o-m0-a-t[00 Pdf Py Vow~- O|M0/A T]\n    front-a[: Front A]\n    atm[ATM]\n    available-balance-cust-ea-piao[Available Balance Cust Ea Piao &:]\n    available-balance-customer-reviews-current[Available Balance | Customer Reviews Current]\n    balance-and-expected-balance-4[Balance And Expected Balance 4]\n    depasit-account-2[Depasit Account | 2]\n    depositor-information-account-ve[Depositor Information: Account Ve | \u2018]\n    expected-bal-pu-ae-3[Expected Bal Pu | Ae 3]\n    l-line-micr-score --> 7-a\n    7-a --> 0-x-go-wm\n    0-x-go-wm --> 00-pdf-py-vow-o-m0-a-t\n    00-pdf-py-vow-o-m0-a-t --> front-a\n    front-a --> atm\n    atm --> available-balance-cust-ea-piao\n    available-balance-cust-ea-piao --> available-balance-customer-reviews-current\n    available-balance-customer-reviews-current --> balance-and-expected-balance-4\n    balance-and-expected-balance-4 --> depasit-account-2\n    depasit-account-2 --> depositor-information-account-ve\n    depositor-information-account-ve --> expected-bal-pu-ae-3",
+  "explanation": "The workflow appears to start with ! | L Line, Micr Score and move through 12 normalized stages. Detected subflows include ATM, Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review."
+}

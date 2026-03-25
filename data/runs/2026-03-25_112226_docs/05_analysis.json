@@ -1,0 +1,62 @@
+{
+  "system_overview": "The workflow appears to start with ! | L Line, Micr Score and move through 12 normalized stages. Detected subflows include ATM, Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review.",
+  "key_stages": [
+    "! | L Line, Micr Score",
+    "- \\ 7 , | A",
+    "0 X | Go Wm \u00a7",
+    "00 Pdf Py Vow~- O|M0/A T",
+    ": Front A",
+    "ATM",
+    "Available Balance Cust Ea Piao &:",
+    "Available Balance | Customer Reviews Current"
+  ],
+  "bottlenecks": [
+    "Manual review and validation steps appear repeatedly and likely create operational delay.",
+    "Source-document ambiguity may hide undocumented work or unclear handoffs."
+  ],
+  "duplicate_activities": [],
+  "manual_intervention_points": [
+    "Available Balance | Customer Reviews Current",
+    "Mote: Review The Number Of ;",
+    "Te : Yp Memo Posting |"
+  ],
+  "risk_touchpoints": [
+    "Te : Yp Memo Posting |"
+  ],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations.",
+    "Where source extraction quality was limited, the prototype preferred marking ambiguity over guessing."
+  ],
+  "inconsistencies": [
+    "Low-confidence canonical mapping for step: 00 Pdf Py Vow~- O|M0/A T",
+    "Low-confidence canonical mapping for step: Qustomer Can Select Cash Or Check",
+    "Low-confidence canonical mapping for step: Mote: Review The Number Of ;",
+    "Low-confidence canonical mapping for step: \u2018Account\u2019 643 K 100% : Checks",
+    "Low-confidence canonical mapping for step: Mage, Front And Back Image, Jpeg",
+    "Low-confidence canonical mapping for step: Fire And Forget Call To :",
+    "Low-confidence canonical mapping for step: 0 X | Go Wm \u00a7",
+    "Low-confidence canonical mapping for step: Pdf Mee Vy Drew Vy |",
+    "Low-confidence canonical mapping for step: \u2018 \u2014 \u2014 | Note: Deposit",
+    "Low-confidence canonical mapping for step: Fea Date",
+    "Low-confidence canonical mapping for step: Number 3",
+    "Low-confidence canonical mapping for step: Available Balance Cust Ea Piao &:",
+    "Low-confidence canonical mapping for step: Oe , Note: Captures Black And",
+    "Low-confidence canonical mapping for step: ] | Image, Grey Scale Image",
+    "Low-confidence canonical mapping for step: - \\ 7 , | A",
+    "Low-confidence canonical mapping for step: : Front A",
+    "Low-confidence canonical mapping for step: Nd Dack Images) || Ose I",
+    "Low-confidence canonical mapping for step: \u2019 ! Virtual Processine Center (V",
+    "Low-confidence canonical mapping for step: \u2014\u2014\u2014\u2014\u2014 I Notification Incase Of Incorrect",
+    "Low-confidence canonical mapping for step: Depasit Account | 2",
+    "Low-confidence canonical mapping for step: Receiving Date X 3",
+    "Low-confidence canonical mapping for step: Available Balance | Customer Reviews Current",
+    "Low-confidence canonical mapping for step: Balance And Expected Balance 4",
+    "Low-confidence canonical mapping for step: Expected Bal Pu | Ae 3",
+    "Low-confidence canonical mapping for step: Oe Customer Confirmson | Updated Balance",
+    "Low-confidence canonical mapping for step: Depositor Information: Account Ve | \u2018",
+    "Low-confidence canonical mapping for step: Te : Yp Memo Posting |",
+    "Low-confidence canonical mapping for step: For Each Check Debit Details Extracted",
+    "Low-confidence canonical mapping for step: ! | L Line, Micr Score",
+    "Some normalized steps have low-confidence mappings and may need manual edge review."
+  ]
+}

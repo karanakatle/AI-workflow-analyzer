@@ -1,0 +1,1137 @@
+{
+  "text_blocks": [
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "text": ". * ATM Process Flow_EndtoEnd_v1.0 x + '@) fr) G) File C:/Users/1830046/OneDrive%20-%20)/PMorgan%20Chase/Documents/ATM%20Proc ess%20Flow EndtoEnd v1.00 pdf Py Vow~- O|M0/A t ils ot) a o P \u2014_ \u2014_ 219 8 Bl & tae ite Prd - J.P Morgan This Only covers customer using chase debit k card (or Mobile version of debit card}at Chase ATM. Foreign cards or Chase Credit Cards : ATM Channel \u2014 don't have \u2018Deposit\u2019 option displayed at the mata a Note: Customer navigates the qd ATM. Qustomer can select Cash or Check Card along with Pin is the primary ment by selecting \u2018Deposit\u2019, | Re uests : Deposit and can make mortgage or credit card information to authenticate followed by \u2018Check\u2019, followed by D PE . Mote: Review the number of ; payments with cash customer. \u2018Account\u2019 643 K 100% : checks and total amount to be | ; \u2014_ Vite i. 4 od \u00a9 Navigate Menu Insert Checks Validates Identity i, Customer selects the choice : VY) Le Customer Enters Pin to of depositing check by a Customer revie \u00a3 : \u00bb - | = ct ci \u2018 S \u00a5 - - \u2014 ' validates the identity selecting \u2018Deposit\u2019 followed a see and informats i ( ) by \u2018Check\u2019 \u2014 $$ pA aR Ss Os Mote: Captures Slack and White Note: ATM is SDP(or Self Directed a Capture icin \u2014_. mage, Front and Back image, JPEG 3 Platform) i.e. S/Wperformsthe | | 0 Ste mage, Grey Scale image functions on the right : : mage uaity : 7 aie Payment Float : an Ss EP ee a acti > : be ncncnemcnnemememee ~ | i 1 \u2014 | ae ee ee ei CARLAR Process ' 5 Holds and Funct tC Bae eee a i | eee Lannaannnnaay Customer Goes to ATM and | Captures, MICR i inserts Card | De ee Se af | | : / | ; ttem Origination Notification | vy) | | el | A2IA Fraud Analytics: A function \u00a9 occurs Le. Fire and forget call to : ee ~ \u2018 t \u2019 to perform A2IA fraud 44 VPC to > moe CF ch) 11:22 AM 3/10/2026",
+      "block_type": "diagram_page",
+      "confidence": 0.72,
+      "extraction_method": "tesseract_image_ocr",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "text": "ta} ATM Process Flow Endtofnd.v1.0 x | GO WM \u00a7 Ofile C:/Users/1g30046 OneDrive%20-%20) aan%20c Nec eTt f / eee OJPMorgan%20\u00a2 hase/Documents/AT M%20Process%20Flow_EndtoEnd v1,00.pdf mee Vy Drew vy | AY eet ee 1 of | (0) Incase of Incorrect Info Customer do have the provision of changing details Customer reviews current balance and expected balance Note: Review the number of checks and total amount to be | Customer receives successful notification of Deposit deposited. \u2018 \u2014 \u2014 | Note: Deposit Summary helps | Customer reviews the checks i customer to know below details: , ee ea ee et 1. Deposit Account Insert checks in ATM machine and information of account ; 2. fea date . number 3. Available Balance Cust ea Piao &: Expected balance: a a -\u2014\u2014 a ee \u2014 balance and expected daiance| i :ncesgnsensSSSSI SIE PPE. oe , Note: Captures Black and White iota bes be Pak ecteal: eatesChadedseee tc ce SDP\\or Self Directed ; | Capture Check images | image, Front and Back image, JPEG : For each Check Debit details extracted out of senscortion detetnaliacaa S/W performs the ee. ] | image, Grey Scale Image | check: OCR amount score, MICR line, MICR score 22 a ie eas the right +4 image Quality peahers Check along with TIFF and Jpeg (front and back images, REST number 3ank details, deposit amount z whe Analysis a Grey scale) Build XME ~~ wansaction dates, and routingnumber, : : : = a cee Tey ae eee en eet Gen WIS I een eee ee eS Oe ee me ee ee en et ee en = ee ee 14 Sra wee \u2014 te i cee ea ee pei ce nee Bab ee ee oe sepesited onus DDA cebts. - \\ 7 , | a PREECE Memo Posting | ' peer pr sss a) Se SS ae ' paras amount t CARLAR Process fas Holds and Funds info respo | | | | = pr -------------- : (4 tL ee ee ee a ee - | . : front a.nd Dack images) || ose i i BE : , AOE \" ee ee ae / aie le i | ) (1 4) CapturesmicR ! | : | sa 0 i \u00e9 | : ' hie ae j ! ; : LSS eee : I | S l | : | | | | | | | ; v . \u2019 ! Virtual Processine Center (V AIA Fraud Analytics: A function | >\u00bb a \" eccurs Le. Fire and forget call to : ' \u2018 ilones 1 VPC to oerform A2IA fraud 4 :",
+      "block_type": "diagram_page",
+      "confidence": 0.72,
+      "extraction_method": "tesseract_image_ocr",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "text": "\u2014\u2014\u2014\u2014\u2014 i Notification Incase of Incorrect Inf a Customer do have the provision of changing details | Customer reviews current balance and expected balance Customer receives successful notification of Deposit Check is validated/ | processed through JPAC Guidelines/ Verifications Note: Deposit Summary helps heck customer to know below details: | pean oo 1. Depasit Account | 2. Receiving date x 3. Available Balance | Customer reviews current |... ._. balance and expected balance 4. Expected bal pu | ae 3 | eo . oe Customer confirmson | updated balance Data to be Extracted: For each Check Debit details extracted out of theck: OCR amount score, MICR line, MICR score Note: Check data such as XML file that contains transaction details of the checks, 1. Depositor information: Account ve | \u2018 : (front and back images) La ent number, Bank details, deposit amount and one! Build XML ot transaction dates, and routing number, IE == me memes Tr eS SS me me Se ee ee eee Cr) 2 memo date and time information for the a \\j~\u2019 deposited anus DDA debits. . te : yp Memo Posting | 2. For each Check Debit details extracted _ Ea 7 | a out of check: OCR amount score, MICR . ! | l line, MICR score along with TIFF and Jpeg \\",
+      "block_type": "diagram_page",
+      "confidence": 0.72,
+      "extraction_method": "tesseract_image_ocr",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    }
+  ],
+  "tables": [],
+  "entities": {
+    "systems": [
+      "ATM",
+      "Fraud",
+      "Image",
+      "Posting"
+    ],
+    "actions": [
+      "post",
+      "review",
+      "validate"
+    ],
+    "channels": [
+      "ATM",
+      "QD"
+    ],
+    "objects": [
+      "check",
+      "deposit",
+      "image"
+    ]
+  },
+  "low_confidence_items": [
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": ".",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "*",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "ATM Process Flow_EndtoEnd_v1.0 x +",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "'@) fr) G) File C:/Users/1830046/OneDrive%20-%20)/PMorgan%20Chase/Documents/ATM%20Proc ess%20Flow EndtoEnd v1.00 pdf",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Py Vow~- O|M0/A t ils ot) a o P",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u2014_ \u2014_ 219 8 Bl &",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "tae",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "ite",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Prd",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "-",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "J.P Morgan",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "This Only covers customer using chase debit k",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "card (or Mobile version of debit card}at Chase",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "ATM.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Foreign cards or Chase Credit Cards",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": ": ATM Channel",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u2014 don't have \u2018Deposit\u2019 option displayed at the mata a Note: Customer navigates the",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "qd ATM.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Qustomer can select Cash or Check Card along with Pin is the primary ment by selecting \u2018Deposit\u2019, | Re uests :",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Deposit and can make mortgage or credit card information to authenticate followed by \u2018Check\u2019, followed by D PE .",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Mote: Review the number of ;",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "payments with cash customer.",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u2018Account\u2019 643 K 100% : checks and total amount to be |",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "; \u2014_ Vite i.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "4 od",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u00a9 Navigate Menu Insert Checks",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Validates Identity",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "i, Customer selects the choice :",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "VY) Le Customer Enters Pin to of depositing check by a Customer revie",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u00a3 : \u00bb - | = ct ci \u2018 S \u00a5 - -",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u2014 ' validates the identity selecting \u2018Deposit\u2019 followed a see and informats i",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "( ) by \u2018Check\u2019 \u2014",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "$$",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "pA aR Ss Os Mote: Captures Slack and White",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Note: ATM is SDP(or Self Directed a Capture icin \u2014_.",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "mage, Front and Back image, JPEG 3",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Platform) i.e.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "S/Wperformsthe | | 0 Ste mage, Grey Scale image",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "functions on the right : : mage uaity :",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "7 aie Payment Float :",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "ta} ATM Process Flow Endtofnd.v1.0 x |",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "GO WM \u00a7 Ofile C:/Users/1g30046 OneDrive%20-%20) aan%20c Nec eTt",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "f / eee OJPMorgan%20\u00a2 hase/Documents/AT M%20Process%20Flow_EndtoEnd v1,00.pdf",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "mee Vy Drew vy | AY",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "eet ee 1 of | (0)",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Incase of",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Incorrect Info",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer do have the",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "provision of changing details",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer reviews current",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "balance and expected balance",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Note: Review the number of",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "checks and total amount to be |",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer receives successful",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "notification of Deposit",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "deposited.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u2018 \u2014 \u2014",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "| Note: Deposit Summary helps |",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer reviews the checks i customer to know below details:",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": ", ee ea ee et 1.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Deposit Account",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Insert checks in ATM machine and information of account ; 2.",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "fea date .",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "number 3.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Available Balance Cust ea Piao",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "&: Expected balance: a a -\u2014\u2014 a ee \u2014",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "balance and expected daiance|",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "i :ncesgnsensSSSSI SIE",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "PPE.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "oe , Note: Captures Black and White iota bes be Pak ecteal: eatesChadedseee tc ce",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "SDP\\or Self Directed ; | Capture Check images | image, Front and Back image, JPEG : For each Check Debit details extracted out of senscortion detetnaliacaa",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "S/W performs the ee.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "] | image, Grey Scale Image | check: OCR amount score, MICR line, MICR score 22 a ie eas",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "the right +4 image Quality peahers Check along with TIFF and Jpeg (front and back images, REST number 3ank details, deposit amount z",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "whe Analysis a Grey scale) Build XME ~~ wansaction dates, and routingnumber,",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": ": : : = a cee Tey ae eee en eet Gen WIS I een eee ee eS Oe ee me ee ee en et ee en = ee ee",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "14 Sra wee \u2014 te i cee ea ee pei ce nee Bab ee ee oe sepesited onus DDA cebts.",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "-",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\\ 7 , | a PREECE Memo Posting | ' peer pr",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "sss a) Se SS ae ' paras amount",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "\u2014\u2014\u2014\u2014\u2014",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "i Notification",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Incase of",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Incorrect Inf",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "a Customer do have the",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "provision of changing details |",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer reviews current",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "balance and expected balance",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer receives successful",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "notification of Deposit",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Check is validated/",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "| processed through JPAC",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Guidelines/ Verifications",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Note: Deposit Summary helps",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "heck customer to know below details:",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "| pean oo 1.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Depasit Account |",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "2.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Receiving date x",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "3.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Available Balance |",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Customer reviews current |...",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "._.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "balance and expected balance",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "4.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Expected bal pu | ae 3 | eo",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": ".",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "oe Customer confirmson |",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "updated balance",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Data to be Extracted:",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "For each Check Debit details extracted out of",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "theck: OCR amount score, MICR line, MICR score",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Note: Check data such as XML file that",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "contains transaction details of the checks,",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "1.",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Depositor information: Account",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "ve",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "| \u2018 : (front and back images)",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "La ent number, Bank details, deposit amount and",
+      "confidence": 0.72,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "one!",
+      "confidence": 0.57,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    }
+  ],
+  "extraction_notes": []
+}

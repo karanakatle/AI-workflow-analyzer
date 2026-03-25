@@ -1,0 +1,29 @@
+{
+  "opportunities": [
+    {
+      "title": "Workflow Routing and Reconciliation Copilot",
+      "problem": "Repeated or duplicated steps suggest handoff and reconciliation overhead across the workflow.",
+      "proposal": "Introduce a routing and reconciliation agent that compares case context, maps it to the canonical flow, and flags duplicate processing or missing transitions.",
+      "agent_type": "Routing/Reconciliation Agent",
+      "category": "Hard + High ROI + Low Risk",
+      "risk": "Medium",
+      "mitigation": [
+        "Start with recommendation-only mode.",
+        "Require human approval before changing downstream routing."
+      ],
+      "confidence": 0.71,
+      "assumptions": [
+        "Duplicate activities represent real rework rather than documentation repetition."
+      ],
+      "linked_steps": [],
+      "roi_driver": "Lower rework and reduced cycle time across shared-core modules.",
+      "roi_score": 0.88,
+      "ease_score": 0.55,
+      "risk_score": 0.76,
+      "final_weighted_score": 0.75
+    }
+  ],
+  "review_notes": [
+    "Recommendations are heuristic in v1 and should be refined after reviewing low-confidence source items."
+  ]
+}

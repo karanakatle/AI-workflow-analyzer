@@ -1,0 +1,46 @@
+{
+  "canonical_entities": {
+    "systems": [],
+    "actions": [],
+    "channels": [],
+    "objects": []
+  },
+  "canonical_steps": [
+    {
+      "canonical_step": "[ /Iccbased 8 0 R ]",
+      "variants": [
+        "[ /ICCBased 8 0 R ]"
+      ],
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    }
+  ],
+  "mappings": [
+    {
+      "original": "[ /ICCBased 8 0 R ]",
+      "mapped_to": "[ /Iccbased 8 0 R ]",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "atm_flow",
+        "file_name": "atm_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    }
+  ],
+  "conflicts": [
+    "Low-confidence canonical mapping for step: [ /Iccbased 8 0 R ]"
+  ],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations."
+  ]
+}

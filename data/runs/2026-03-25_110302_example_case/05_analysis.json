@@ -1,0 +1,35 @@
+{
+  "system_overview": "The workflow appears to start with 90</Pdf:Producer> </Rdf:Description> and move through 8 normalized stages. Detected subflows include Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review.",
+  "key_stages": [
+    "90</Pdf:Producer> </Rdf:Description>",
+    "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+    "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+    "Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+    "Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+    "Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+    "[ /Iccbased 8 0 R ]",
+    "[/Iccbased 9 0 R] <?Xpacket Begin=\""
+  ],
+  "bottlenecks": [
+    "Source-document ambiguity may hide undocumented work or unclear handoffs.",
+    "Volume or effort table data is present and should be compared against the flow for hidden bottlenecks."
+  ],
+  "duplicate_activities": [],
+  "manual_intervention_points": [],
+  "risk_touchpoints": [],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations.",
+    "Where source extraction quality was limited, the prototype preferred marking ambiguity over guessing."
+  ],
+  "inconsistencies": [
+    "Low-confidence canonical mapping for step: [ /Iccbased 8 0 R ]",
+    "Low-confidence canonical mapping for step: [/Iccbased 9 0 R] <?Xpacket Begin=\"",
+    "Low-confidence canonical mapping for step: Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+    "Low-confidence canonical mapping for step: Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+    "Low-confidence canonical mapping for step: Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+    "Low-confidence canonical mapping for step: Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+    "Low-confidence canonical mapping for step: Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+    "Low-confidence canonical mapping for step: 90</Pdf:Producer> </Rdf:Description>",
+    "Some normalized steps have low-confidence mappings and may need manual edge review."
+  ]
+}

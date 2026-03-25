@@ -1,0 +1,83 @@
+[
+  {
+    "document_id": "atm_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "[ /ICCBased 8 0 R ]",
+    "confidence": 0.43,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "[/ICCBased 9 0 R]",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "<?xpacket begin=\"",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "</rdf:Description>",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "<xmp:Thumbnails>",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "</xmp:Thumbnails>",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "</rdf:Description>",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "</xmpMM:DerivedFrom>",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "<xmpMM:History>",
+    "confidence": 0.7,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  }
+]

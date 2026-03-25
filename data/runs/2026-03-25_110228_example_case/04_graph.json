@@ -1,0 +1,312 @@
+{
+  "nodes": [
+    {
+      "id": "0-contents-8-0-r-cropbox-0",
+      "label": "0]/Contents 8 0 R/Cropbox[0",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "0-mediabox-0",
+      "label": "0]/Mediabox[0",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "0-parent-1-0-r-resources-colorspace-cs0-7-0",
+      "label": "0]/Parent 1 0 R/Resources<</Colorspace<</Cs0 7 0",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "4-0-obj-length-5",
+      "label": "4 0 Obj << /Length 5",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "4-0-obj-linearized-1-l-49517-o",
+      "label": "4 0 Obj <</Linearized 1/L 49517/O",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "4-build-19e266-quartz-pdfcontext-creationdate",
+      "label": "4 \\(Build 19E266\\) Quartz Pdfcontext) /Creationdate",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "4541-377",
+      "label": "4541 377",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "548-bleedbox-0",
+      "label": "548]/Bleedbox[0",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "0-contents-8-0-r-cropbox-0",
+      "target": "0-mediabox-0",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "0-mediabox-0",
+      "target": "0-parent-1-0-r-resources-colorspace-cs0-7-0",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "0-parent-1-0-r-resources-colorspace-cs0-7-0",
+      "target": "4-0-obj-length-5",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "4-0-obj-length-5",
+      "target": "4-0-obj-linearized-1-l-49517-o",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "4-0-obj-linearized-1-l-49517-o",
+      "target": "4-build-19e266-quartz-pdfcontext-creationdate",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "4-build-19e266-quartz-pdfcontext-creationdate",
+      "target": "4541-377",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "4541-377",
+      "target": "548-bleedbox-0",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    }
+  ],
+  "subflows": [
+    {
+      "name": "Process",
+      "steps": [
+        "0]/Contents 8 0 R/Cropbox[0",
+        "0]/Mediabox[0",
+        "0]/Parent 1 0 R/Resources<</Colorspace<</Cs0 7 0",
+        "4 0 Obj << /Length 5",
+        "4 0 Obj <</Linearized 1/L 49517/O",
+        "4 \\(Build 19E266\\) Quartz Pdfcontext) /Creationdate",
+        "4541 377",
+        "548]/Bleedbox[0"
+      ]
+    }
+  ],
+  "unresolved_links": [
+    "Some normalized steps have low-confidence mappings and may need manual edge review."
+  ],
+  "paths": [
+    [
+      "0]/Contents 8 0 R/Cropbox[0",
+      "0]/Mediabox[0",
+      "0]/Parent 1 0 R/Resources<</Colorspace<</Cs0 7 0",
+      "4 0 Obj << /Length 5",
+      "4 0 Obj <</Linearized 1/L 49517/O",
+      "4 \\(Build 19E266\\) Quartz Pdfcontext) /Creationdate",
+      "4541 377",
+      "548]/Bleedbox[0"
+    ]
+  ],
+  "mermaid": "flowchart TD\n    0-contents-8-0-r-cropbox-0[0]/Contents 8 0 R/Cropbox[0]\n    0-mediabox-0[0]/Mediabox[0]\n    0-parent-1-0-r-resources-colorspace-cs0-7-0[0]/Parent 1 0 R/Resources<</Colorspace<</Cs0 7 0]\n    4-0-obj-length-5[4 0 Obj << /Length 5]\n    4-0-obj-linearized-1-l-49517-o[4 0 Obj <</Linearized 1/L 49517/O]\n    4-build-19e266-quartz-pdfcontext-creationdate[4 \\(Build 19E266\\) Quartz Pdfcontext) /Creationdate]\n    4541-377[4541 377]\n    548-bleedbox-0[548]/Bleedbox[0]\n    0-contents-8-0-r-cropbox-0 --> 0-mediabox-0\n    0-mediabox-0 --> 0-parent-1-0-r-resources-colorspace-cs0-7-0\n    0-parent-1-0-r-resources-colorspace-cs0-7-0 --> 4-0-obj-length-5\n    4-0-obj-length-5 --> 4-0-obj-linearized-1-l-49517-o\n    4-0-obj-linearized-1-l-49517-o --> 4-build-19e266-quartz-pdfcontext-creationdate\n    4-build-19e266-quartz-pdfcontext-creationdate --> 4541-377\n    4541-377 --> 548-bleedbox-0",
+  "explanation": "The workflow appears to start with 0]/Contents 8 0 R/Cropbox[0 and move through 8 normalized stages. Detected subflows include Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review."
+}

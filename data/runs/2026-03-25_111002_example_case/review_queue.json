@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "atm_flow",
+    "page_number": 1,
+    "issue_type": "empty_page_extraction",
+    "text": "No readable text extracted from page.",
+    "confidence": 0.15,
+    "suggested_action": "Review page manually or check OCR quality.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "empty_page_extraction",
+    "text": "No readable text extracted from page.",
+    "confidence": 0.15,
+    "suggested_action": "Review page manually or check OCR quality.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  }
+]

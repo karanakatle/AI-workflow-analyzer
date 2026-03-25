@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "iccbased-8-0-r",
+      "label": "[ /Iccbased 8 0 R ]",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "subflows": [
+    {
+      "name": "Process",
+      "steps": [
+        "[ /Iccbased 8 0 R ]"
+      ]
+    }
+  ],
+  "unresolved_links": [
+    "Some normalized steps have low-confidence mappings and may need manual edge review.",
+    "Insufficient extracted steps to reconstruct a reliable flow."
+  ],
+  "paths": [
+    [
+      "[ /Iccbased 8 0 R ]"
+    ]
+  ],
+  "mermaid": "flowchart TD\n    iccbased-8-0-r[[ /Iccbased 8 0 R ]]",
+  "explanation": "The workflow appears to start with [ /Iccbased 8 0 R ] and move through 1 normalized stages. Detected subflows include Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review. Insufficient extracted steps to reconstruct a reliable flow."
+}

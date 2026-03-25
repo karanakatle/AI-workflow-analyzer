@@ -1,0 +1,971 @@
+{
+  "text_blocks": [
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "text": "4 0 obj << /Length 5 0 R /Filter /FlateDecode >> stream endstream 5 0 obj 2 0 obj << /Type /Page /Parent 3 0 R /Resources 6 0 R /Contents 4 0 R >> 6 0 obj << /ProcSet [ /PDF ] /ColorSpace << /Cs1 7 0 R >> >> 8 0 obj << /Length 9 0 R /N 3 /Alternate /DeviceRGB /Filter /FlateDecode >> stream TIj\"]&=& D}J}/G 0j&jaj SwBOK/X/_ ~5f5wug endstream 9 0 obj 7 0 obj [ /ICCBased 8 0 R ] 3 0 obj << /Type /Pages /MediaBox [0 0 494 533] /Count 1 /Kids [ 2 0 R ] >> 10 0 obj << /Type /Catalog /Pages 3 0 R >> 1 0 obj << /Producer (macOS Version 10.15.4 \\(Build 19E266\\) Quartz PDFContext) /CreationDate (D:20200402001632Z00'00') /ModDate (D:20200402001632Z00'00') >> 0000000000 65535 f 0000003688 00000 n 0000000639 00000 n 0000003555 00000 n 0000000022 00000 n 0000000620 00000 n 0000000719 00000 n 0000003520 00000 n 0000000787 00000 n 0000003500 00000 n 0000003638 00000 n trailer << /Size 11 /Root 10 0 R /Info 1 0 R /ID [ <14864c52aedd53b2a798b4cb14c2073f> <14864c52aedd53b2a798b4cb14c2073f> ] >> startxref",
+      "block_type": "diagram_page",
+      "confidence": 0.82,
+      "extraction_method": "strings_pdf_fallback",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "text": "4 0 obj <</Linearized 1/L 49517/O 6/E 5124/N 1/T 49323/H [ 516 142]>> 0000000016 00000 n 0000000658 00000 n 0000000718 00000 n 0000001168 00000 n 0000001201 00000 n 0000002004 00000 n 0000004651 00000 n 0000004764 00000 n 0000004887 00000 n 0000004982 00000 n 0000000516 00000 n trailer <</Size 15/Root 5 0 R/Info 3 0 R/ID[<794203DE118F4BA8AD0E7554A4E647DA><E2CCBB09860045FD82F616D0E2452182>]/Prev 49315>> startxref 14 0 obj <</Filter/FlateDecode/I 75/Length 64/S 38>>stream endstream 5 0 obj <</Metadata 2 0 R/Pages 1 0 R/Type/Catalog>> 6 0 obj <</ArtBox[23.499 21.4541 377.464 378.548]/BleedBox[0.0 0.0 400.0 400.0]/Contents 8 0 R/CropBox[0.0 0.0 400.0 400.0]/MediaBox[0.0 0.0 400.0 400.0]/Parent 1 0 R/Resources<</ColorSpace<</CS0 7 0 R/CS1 7 0 R>>/ExtGState<</GS0 10 0 R>>/Properties<</MC0<</Color[20224 32768 65535]/Dimmed false/Editable true/Preview true/Printed true/Title(Layer 1)/Visible true>>>>/Shading<</Sh0 13 0 R>>>>/Rotate 0/TrimBox[0.0 0.0 400.0 400.0]/Type/Page>> 7 0 obj [/ICCBased 9 0 R] 8 0 obj <</Filter/FlateDecode/Length 735>>stream o lfF' endstream 9 0 obj <</Filter/FlateDecode/Length 2574/N 3>>stream !\"F$H:R Qd?r 9 0J:EAi I JlN< C&13#s$ Y,+>TB( endstream 10 0 obj <</AIS false/BM/Normal/CA 1.0/OP false/OPM 1/SA true/SMask/None/Type/ExtGState/ca 1.0/op false>> 11 0 obj <</C0[0.709808 0.0509796 0.0745087]/C1[0.862747 0.121567 0.0980377]/Domain[0.0 1.0]/FunctionType 2/N 1.0>> 12 0 obj <</Bounds[]/Domain[0.0 1.0]/Encode[0.0 1.0]/FunctionType 3/Functions[11 0 R]>> 13 0 obj <</AntiAlias false/ColorSpace 7 0 R/Coords[0.0 0.0 1.0 0.0]/Domain[0.0 1.0]/Extend[true true]/Function 12 0 R/ShadingType 2>> 1 0 obj <</Count 1/Kids[6 0 R]/Type/Pages>> 2 0 obj <</Length 43874/Subtype/XML/Type/Metadata>>stream <?xpacket begin=\" \" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 5.0-c060 61.134777, 2010/02/12-17:32:00 \"> <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"> <rdf:Description rdf:about=\"\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\"> <dc:format>application/pdf</dc:format> <dc:title> <rdf:Alt> <rdf:li xml:lang=\"x-default\">validation-canvas_red copy</rdf:li> </rdf:Alt> </dc:title> </rdf:Description> <rdf:Description rdf:about=\"\" xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\" xmlns:xmpGImg=\"http://ns.adobe.com/xap/1.0/g/img/\"> <xmp:CreatorTool>Adobe Illustrator CS5</xmp:CreatorTool> <xmp:CreateDate>2012-04-09T17:38:13-07:00</xmp:CreateDate> <xmp:ModifyDate>2012-04-09T17:38:13-07:00</xmp:ModifyDate> <xmp:MetadataDate>2012-04-09T17:38:13-07:00</xmp:MetadataDate> <xmp:Thumbnails> <rdf:Alt> <rdf:li rdf:parseType=\"Resource\"> <xmpGImg:width>256</xmpGImg:width> <xmpGImg:height>256</xmpGImg:height> <xmpGImg:format>JPEG</xmpGImg:format> <xmpGImg:image>/9j/4AAQSkZJRgABAgEASABIAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABAASAAAAAEA&#xA;AQBIAAAAAQAB/+4ADkFkb2JlAGTAAAAAAf/bAIQABgQEBAUEBgUFBgkGBQYJCwgGBggLDAoKCwoK&#xA;DBAMDAwMDAwQDA4PEA8ODBMTFBQTExwbGxscHx8fHx8fHx8fHwEHBwcNDA0YEBAYGhURFRofHx8f&#xA;Hx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8f/8AAEQgBAAEAAwER&#xA;AAIRAQMRAf/EAaIAAAAHAQEBAQEAAAAAAAAAAAQFAwIGAQAHCAkKCwEAAgIDAQEBAQEAAAAAAAAA&#xA;AQACAwQFBgcICQoLEAACAQMDAgQCBgcDBAIGAnMBAgMRBAAFIRIxQVEGE2EicYEUMpGhBxWxQiPB&#xA;UtHhMxZi8CRygvElQzRTkqKyY3PCNUQnk6OzNhdUZHTD0uIIJoMJChgZhJRFRqS0VtNVKBry4/PE&#xA;1OT0ZXWFlaW1xdXl9WZ2hpamtsbW5vY3R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo+Ck5SVlpeYmZ&#xA;qbnJ2en5KjpKWmp6ipqqusra6voRAAICAQIDBQUEBQYECAMDbQEAAhEDBCESMUEFURNhIgZxgZEy&#xA;obHwFMHR4SNCFVJicvEzJDRDghaSUyWiY7LCB3PSNeJEgxdUkwgJChgZJjZFGidkdFU38qOzwygp&#xA;0+PzhJSktMTU5PRldYWVpbXF1eX1RlZmdoaWprbG1ub2R1dnd4eXp7fH1+f3OEhYaHiImKi4yNjo&#xA;+DlJWWl5iZmpucnZ6fkqOkpaanqKmqq6ytrq+v/aAAwDAQACEQMRAD8A9U4q7FXYq7FXYq7FXYq7&#xA;FXYq7FXYq7FXYqtllihieaZ1jijUvJI5CqqqKlmJ2AAxSASaD5z/ADI/PrWNWu59J8mzGx0qJiku&#xA;srtNOR19Gv8Adr4H7R9umYGfVVsHsOyfZ7iHHl+XQfr+55Nc2Yu5mnvZpru5fd555Gd2PXdia5gn&#xA;NIvWQ0OKIoBEaXPqejzC40XUbnTbhTyD28rKCf8AKUH4h7HDHPINefs3DkFEfpe6/lR+esup3sPl&#xA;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</xmpGImg:image> </rdf:li> </rdf:Alt> </xmp:Thumbnails> </rdf:Description> <rdf:Description rdf:about=\"\" xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\" xmlns:stRef=\"http://ns.adobe.com/xap/1.0/sType/ResourceRef#\" xmlns:stEvt=\"http://ns.adobe.com/xap/1.0/sType/ResourceEvent#\"> <xmpMM:OriginalDocumentID>uuid:9E3E5C9A8C81DB118734DB58FDDE4BA7</xmpMM:OriginalDocumentID> <xmpMM:DocumentID>xmp.did:FA7F11740720681188C6C69E712D9A74</xmpMM:DocumentID> <xmpMM:InstanceID>uuid:4be10b28-0bd4-9a4f-8f95-0dd6abf6e212</xmpMM:InstanceID> <xmpMM:RenditionClass>proof:pdf</xmpMM:RenditionClass> <xmpMM:DerivedFrom rdf:parseType=\"Resource\"> <stRef:instanceID>uuid:92ca554a-11cd-734c-9678-0f9a42b935e3</stRef:instanceID> <stRef:documentID>xmp.did:F87F11740720681188C6C69E712D9A74</stRef:documentID> <stRef:originalDocumentID>uuid:9E3E5C9A8C81DB118734DB58FDDE4BA7</stRef:originalDocumentID> <stRef:renditionClass>proof:pdf</stRef:renditionClass> </xmpMM:DerivedFrom> <xmpMM:History> <rdf:Seq> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp.iid:F77F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:when>2012-04-09T17:03:33-07:00</stEvt:when> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <stEvt:changed>/</stEvt:changed> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp.iid:F87F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:when>2012-04-09T17:11:36-07:00</stEvt:when> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <stEvt:changed>/</stEvt:changed> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp.iid:FA7F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:when>2012-04-09T17:38:03-07:00</stEvt:when> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <stEvt:changed>/</stEvt:changed> </rdf:li> </rdf:Seq> </xmpMM:History> </rdf:Description> <rdf:Description rdf:about=\"\" xmlns:illustrator=\"http://ns.adobe.com/illustrator/1.0/\"> <illustrator:StartupProfile>Basic RGB</illustrator:StartupProfile> </rdf:Description> <rdf:Description rdf:about=\"\" xmlns:xmpTPg=\"http://ns.adobe.com/xap/1.0/t/pg/\" xmlns:stDim=\"http://ns.adobe.com/xap/1.0/sType/Dimensions#\" xmlns:xmpG=\"http://ns.adobe.com/xap/1.0/g/\"> <xmpTPg:NPages>1</xmpTPg:NPages> <xmpTPg:HasVisibleTransparency>False</xmpTPg:HasVisibleTransparency> <xmpTPg:HasVisibleOverprint>False</xmpTPg:HasVisibleOverprint> <xmpTPg:MaxPageSize rdf:parseType=\"Resource\"> <stDim:w>400.000000</stDim:w> <stDim:h>400.000000</stDim:h> <stDim:unit>Points</stDim:unit> </xmpTPg:MaxPageSize> <xmpTPg:PlateNames> <rdf:Seq> <rdf:li>Cyan</rdf:li> <rdf:li>Magenta</rdf:li> <rdf:li>Yellow</rdf:li> <rdf:li>Black</rdf:li> </rdf:Seq> </xmpTPg:PlateNames> <xmpTPg:SwatchGroups> <rdf:Seq> <rdf:li rdf:parseType=\"Resource\"> <xmpG:groupName>Default Swatch Group</xmpG:groupName> <xmpG:groupType>0</xmpG:groupType> <xmpG:Colorants> <rdf:Seq> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>White</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>255</xmpG:red> <xmpG:green>255</xmpG:green> <xmpG:blue>255</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>Black</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>0</xmpG:green> <xmpG:blue>0</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Red</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>255</xmpG:red> <xmpG:green>0</xmpG:green> <xmpG:blue>0</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Yellow</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>255</xmpG:red> <xmpG:green>255</xmpG:green> <xmpG:blue>0</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Green</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>255</xmpG:green> <xmpG:blue>0</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Cyan</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>255</xmpG:green> <xmpG:blue>255</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Blue</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>0</xmpG:green> <xmpG:blue>255</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Magenta</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>255</xmpG:red> <xmpG:green>0</xmpG:green> <xmpG:blue>255</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=193 G=39 B=45</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>193</xmpG:red> <xmpG:green>39</xmpG:green> <xmpG:blue>45</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=237 G=28 B=36</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>237</xmpG:red> <xmpG:green>28</xmpG:green> <xmpG:blue>36</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=241 G=90 B=36</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>241</xmpG:red> <xmpG:green>90</xmpG:green> <xmpG:blue>36</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=247 G=147 B=30</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>247</xmpG:red> <xmpG:green>147</xmpG:green> <xmpG:blue>30</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=251 G=176 B=59</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>251</xmpG:red> <xmpG:green>176</xmpG:green> <xmpG:blue>59</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=252 G=238 B=33</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>252</xmpG:red> <xmpG:green>238</xmpG:green> <xmpG:blue>33</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=217 G=224 B=33</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>217</xmpG:red> <xmpG:green>224</xmpG:green> <xmpG:blue>33</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=140 G=198 B=63</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>140</xmpG:red> <xmpG:green>198</xmpG:green> <xmpG:blue>63</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=57 G=181 B=74</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>57</xmpG:red> <xmpG:green>181</xmpG:green> <xmpG:blue>74</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=146 B=69</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>146</xmpG:green> <xmpG:blue>69</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=104 B=55</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>104</xmpG:green> <xmpG:blue>55</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=34 G=181 B=115</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>34</xmpG:red> <xmpG:green>181</xmpG:green> <xmpG:blue>115</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=169 B=157</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>169</xmpG:green> <xmpG:blue>157</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=41 G=171 B=226</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>41</xmpG:red> <xmpG:green>171</xmpG:green> <xmpG:blue>226</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=113 B=188</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>113</xmpG:green> <xmpG:blue>188</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=46 G=49 B=146</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>46</xmpG:red> <xmpG:green>49</xmpG:green> <xmpG:blue>146</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=27 G=20 B=100</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>27</xmpG:red> <xmpG:green>20</xmpG:green> <xmpG:blue>100</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=102 G=45 B=145</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>102</xmpG:red> <xmpG:green>45</xmpG:green> <xmpG:blue>145</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=147 G=39 B=143</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>147</xmpG:red> <xmpG:green>39</xmpG:green> <xmpG:blue>143</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=158 G=0 B=93</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>158</xmpG:red> <xmpG:green>0</xmpG:green> <xmpG:blue>93</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=212 G=20 B=90</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>212</xmpG:red> <xmpG:green>20</xmpG:green> <xmpG:blue>90</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=237 G=30 B=121</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>237</xmpG:red> <xmpG:green>30</xmpG:green> <xmpG:blue>121</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=199 G=178 B=153</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>199</xmpG:red> <xmpG:green>178</xmpG:green> <xmpG:blue>153</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=153 G=134 B=117</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>153</xmpG:red> <xmpG:green>134</xmpG:green> <xmpG:blue>117</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=115 G=99 B=87</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>115</xmpG:red> <xmpG:green>99</xmpG:green> <xmpG:blue>87</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=83 G=71 B=65</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>83</xmpG:red> <xmpG:green>71</xmpG:green> <xmpG:blue>65</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=198 G=156 B=109</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>198</xmpG:red> <xmpG:green>156</xmpG:green> <xmpG:blue>109</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=166 G=124 B=82</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>166</xmpG:red> <xmpG:green>124</xmpG:green> <xmpG:blue>82</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=140 G=98 B=57</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>140</xmpG:red> <xmpG:green>98</xmpG:green> <xmpG:blue>57</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=117 G=76 B=36</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>117</xmpG:red> <xmpG:green>76</xmpG:green> <xmpG:blue>36</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=96 G=56 B=19</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>96</xmpG:red> <xmpG:green>56</xmpG:green> <xmpG:blue>19</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=66 G=33 B=11</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>66</xmpG:red> <xmpG:green>33</xmpG:green> <xmpG:blue>11</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=146 G=13 B=19 1</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>146</xmpG:red> <xmpG:green>13</xmpG:green> <xmpG:blue>19</xmpG:blue> </rdf:li> </rdf:Seq> </xmpG:Colorants> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:groupName>Grays</xmpG:groupName> <xmpG:groupType>1</xmpG:groupType> <xmpG:Colorants> <rdf:Seq> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=0 B=0</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>0</xmpG:red> <xmpG:green>0</xmpG:green> <xmpG:blue>0</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=26 G=26 B=26</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>26</xmpG:red> <xmpG:green>26</xmpG:green> <xmpG:blue>26</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=51 G=51 B=51</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>51</xmpG:red> <xmpG:green>51</xmpG:green> <xmpG:blue>51</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=77 G=77 B=77</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>77</xmpG:red> <xmpG:green>77</xmpG:green> <xmpG:blue>77</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=102 G=102 B=102</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>102</xmpG:red> <xmpG:green>102</xmpG:green> <xmpG:blue>102</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=128 G=128 B=128</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>128</xmpG:red> <xmpG:green>128</xmpG:green> <xmpG:blue>128</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=153 G=153 B=153</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>153</xmpG:red> <xmpG:green>153</xmpG:green> <xmpG:blue>153</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=179 G=179 B=179</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>179</xmpG:red> <xmpG:green>179</xmpG:green> <xmpG:blue>179</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=204 G=204 B=204</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>204</xmpG:red> <xmpG:green>204</xmpG:green> <xmpG:blue>204</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=230 G=230 B=230</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>230</xmpG:red> <xmpG:green>230</xmpG:green> <xmpG:blue>230</xmpG:blue> </rdf:li> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=242 G=242 B=242</xmpG:swatchName> <xmpG:mode>RGB</xmpG:mode> <xmpG:type>PROCESS</xmpG:type> <xmpG:red>242</xmpG:red> <xmpG:green>242</xmpG:green> <xmpG:blue>242</xmpG:blue> </rdf:li> </rdf:Seq> </xmpG:Colorants> </rdf:li> </rdf:Seq> </xmpTPg:SwatchGroups> </rdf:Description> <rdf:Description rdf:about=\"\" xmlns:pdf=\"http://ns.adobe.com/pdf/1.3/\"> <pdf:Producer>Adobe PDF library 9.90</pdf:Producer> </rdf:Description> </rdf:RDF> </x:xmpmeta> <?xpacket end=\"w\"?> endstream 3 0 obj <</CreationDate(D:20120409173813-07'00')/Creator(Adobe Illustrator CS5)/ModDate(D:20120409173813-07'00')/Producer(Adobe PDF library 9.90)/Title(validation-canvas_red copy)>> 0000000000 65535 f 0000005124 00000 n 0000005175 00000 n 0000049126 00000 n trailer <</Size 4/ID[<794203DE118F4BA8AD0E7554A4E647DA><E2CCBB09860045FD82F616D0E2452182>]>> startxref",
+      "block_type": "diagram_page",
+      "confidence": 0.82,
+      "extraction_method": "strings_pdf_fallback",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    }
+  ],
+  "tables": [
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "title": "atm_flow.pdf inferred table",
+      "rows": [
+        [
+          "4",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/Length",
+          "5",
+          "0",
+          "R",
+          "/Filter",
+          "/FlateDecode",
+          ">>"
+        ],
+        [
+          "5",
+          "0",
+          "obj"
+        ],
+        [
+          "2",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/Type",
+          "/Page",
+          "/Parent",
+          "3",
+          "0",
+          "R",
+          "/Resources",
+          "6",
+          "0",
+          "R",
+          "/Contents",
+          "4",
+          "0",
+          "R",
+          ">>"
+        ],
+        [
+          "6",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/ProcSet",
+          "[",
+          "/PDF",
+          "]",
+          "/ColorSpace",
+          "<<",
+          "/Cs1",
+          "7",
+          "0",
+          "R",
+          ">>",
+          ">>"
+        ],
+        [
+          "8",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/Length",
+          "9",
+          "0",
+          "R",
+          "/N",
+          "3",
+          "/Alternate",
+          "/DeviceRGB",
+          "/Filter",
+          "/FlateDecode",
+          ">>"
+        ],
+        [
+          "9",
+          "0",
+          "obj"
+        ],
+        [
+          "7",
+          "0",
+          "obj"
+        ],
+        [
+          "[",
+          "/ICCBased",
+          "8",
+          "0",
+          "R",
+          "]"
+        ],
+        [
+          "3",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/Type",
+          "/Pages",
+          "/MediaBox",
+          "[0",
+          "0",
+          "494",
+          "533]",
+          "/Count",
+          "1",
+          "/Kids",
+          "[",
+          "2",
+          "0",
+          "R",
+          "]",
+          ">>"
+        ],
+        [
+          "10",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/Type",
+          "/Catalog",
+          "/Pages",
+          "3",
+          "0",
+          "R",
+          ">>"
+        ],
+        [
+          "1",
+          "0",
+          "obj"
+        ],
+        [
+          "<<",
+          "/Producer",
+          "(macOS",
+          "Version",
+          "10.15.4",
+          "\\(Build",
+          "19E266\\)",
+          "Quartz",
+          "PDFContext)",
+          "/CreationDate"
+        ],
+        [
+          "(D:20200402001632Z00'00')",
+          "/ModDate",
+          "(D:20200402001632Z00'00')",
+          ">>"
+        ],
+        [
+          "0000000000",
+          "65535",
+          "f"
+        ]
+      ],
+      "confidence": 0.65,
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "title": "lockbox_flow.pdf inferred table",
+      "rows": [
+        [
+          "4",
+          "0",
+          "obj"
+        ],
+        [
+          "<</Linearized",
+          "1/L",
+          "49517/O",
+          "6/E",
+          "5124/N",
+          "1/T",
+          "49323/H",
+          "[",
+          "516",
+          "142]>>"
+        ],
+        [
+          "0000000016",
+          "00000",
+          "n"
+        ],
+        [
+          "0000000658",
+          "00000",
+          "n"
+        ],
+        [
+          "0000000718",
+          "00000",
+          "n"
+        ],
+        [
+          "0000001168",
+          "00000",
+          "n"
+        ],
+        [
+          "0000001201",
+          "00000",
+          "n"
+        ],
+        [
+          "0000002004",
+          "00000",
+          "n"
+        ],
+        [
+          "0000004651",
+          "00000",
+          "n"
+        ],
+        [
+          "0000004764",
+          "00000",
+          "n"
+        ],
+        [
+          "0000004887",
+          "00000",
+          "n"
+        ],
+        [
+          "0000004982",
+          "00000",
+          "n"
+        ],
+        [
+          "0000000516",
+          "00000",
+          "n"
+        ],
+        [
+          "<</Size",
+          "15/Root",
+          "5",
+          "0",
+          "R/Info",
+          "3",
+          "0",
+          "R/ID[<794203DE118F4BA8AD0E7554A4E647DA><E2CCBB09860045FD82F616D0E2452182>]/Prev",
+          "49315>>"
+        ],
+        [
+          "14",
+          "0",
+          "obj"
+        ],
+        [
+          "<</Filter/FlateDecode/I",
+          "75/Length",
+          "64/S",
+          "38>>stream"
+        ],
+        [
+          "5",
+          "0",
+          "obj"
+        ],
+        [
+          "<</Metadata",
+          "2",
+          "0",
+          "R/Pages",
+          "1",
+          "0",
+          "R/Type/Catalog>>"
+        ],
+        [
+          "6",
+          "0",
+          "obj"
+        ],
+        [
+          "<</ArtBox[23.499",
+          "21.4541",
+          "377.464",
+          "378.548]/BleedBox[0.0",
+          "0.0",
+          "400.0",
+          "400.0]/Contents",
+          "8",
+          "0",
+          "R/CropBox[0.0",
+          "0.0",
+          "400.0",
+          "400.0]/MediaBox[0.0",
+          "0.0",
+          "400.0",
+          "400.0]/Parent",
+          "1",
+          "0",
+          "R/Resources<</ColorSpace<</CS0",
+          "7",
+          "0",
+          "R/CS1",
+          "7",
+          "0",
+          "R>>/ExtGState<</GS0",
+          "10",
+          "0",
+          "R>>/Properties<</MC0<</Color[20224",
+          "32768",
+          "65535]/Dimmed",
+          "false/Editable",
+          "true/Preview",
+          "true/Printed",
+          "true/Title(Layer",
+          "1)/Visible",
+          "true>>>>/Shading<</Sh0",
+          "13",
+          "0",
+          "R>>>>/Rotate",
+          "0/TrimBox[0.0",
+          "0.0",
+          "400.0",
+          "400.0]/Type/Page>>"
+        ]
+      ],
+      "confidence": 0.65,
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    }
+  ],
+  "entities": {
+    "systems": [
+      "ATM",
+      "Image"
+    ],
+    "actions": [
+      "review"
+    ],
+    "channels": [
+      "ATM",
+      "QD"
+    ],
+    "objects": [
+      "image"
+    ]
+  },
+  "low_confidence_items": [
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "4 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "stream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "endstream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "5 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "2 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "6 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "8 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "stream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "TIj\"]&=&",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "D}J}/G",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0j&jaj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "SwBOK/X/_",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "~5f5wug",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "endstream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "9 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "7 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "[ /ICCBased 8 0 R ]",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "3 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "10 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "1 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000000 65535 f",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000003688 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000639 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000003555 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000022 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000620 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000719 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000003520 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000787 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000003500 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000003638 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "atm_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "trailer",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "4 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000016 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000658 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000718 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000001168 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000001201 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000002004 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000004651 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000004764 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000004887 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000004982 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0000000516 00000 n",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "trailer",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "startxref",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "14 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "endstream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "5 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "6 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "7 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "[/ICCBased 9 0 R]",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "8 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "o lfF'",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "endstream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "9 0 obj",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "!\"F$H:R",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Qd?r",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "9",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "0J:EAi",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "I",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "JlN<",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "C&13#s$",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "Y,+>TB(",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    },
+    {
+      "document_id": "lockbox_flow",
+      "page_number": 1,
+      "issue_type": "low_confidence_text",
+      "text": "endstream",
+      "confidence": 0.7,
+      "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+    }
+  ],
+  "extraction_notes": []
+}

@@ -1,0 +1,249 @@
+{
+  "canonical_entities": {
+    "systems": [],
+    "actions": [],
+    "channels": [],
+    "objects": []
+  },
+  "canonical_steps": [
+    {
+      "canonical_step": "90</Pdf:Producer> </Rdf:Description>",
+      "variants": [
+        "90</pdf:Producer> </rdf:Description>"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+      "variants": [
+        "did:F87F11740720681188C6C69E712D9A74</stRef:documentID> <stRef:originalDocumentID>uuid:9E3E5C9A8C81DB118734DB58FDDE4BA7</stRef:originalDocumentID> <stRef:renditionClass>proof:pdf</stRef:renditionClass> </xmpMM:DerivedFrom> <xmpMM:History> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+      "variants": [
+        "did:FA7F11740720681188C6C69E712D9A74</xmpMM:DocumentID> <xmpMM:InstanceID>uuid:4be10b28-0bd4-9a4f-8f95-0dd6abf6e212</xmpMM:InstanceID> <xmpMM:RenditionClass>proof:pdf</xmpMM:RenditionClass> <xmpMM:DerivedFrom rdf:parseType=\"Resource\"> <stRef:instanceID>uuid:92ca554a-11cd-734c-9678-0f9a42b935e3</stRef:instanceID> <stRef:documentID>xmp"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "variants": [
+        "iid:F77F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "variants": [
+        "iid:F87F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+      "variants": [
+        "iid:FA7F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> </xmpMM:History> </rdf:Description> <rdf:Description rdf:about=\"\" <illustrator:StartupProfile>Basic RGB</illustrator:StartupProfile> </rdf:Description> <rdf:Description rdf:about=\"\" <xmpTPg:NPages>1</xmpTPg:NPages> <xmpTPg:HasVisibleTransparency>False</xmpTPg:HasVisibleTransparency> <xmpTPg:HasVisibleOverprint>False</xmpTPg:HasVisibleOverprint> <xmpTPg:MaxPageSize rdf:parseType=\"Resource\"> <stDim:unit>Points</stDim:unit> </xmpTPg:MaxPageSize> <xmpTPg:PlateNames> </xmpTPg:PlateNames> <xmpTPg:SwatchGroups> <rdf:li rdf:parseType=\"Resource\"> <xmpG:groupName>Default Swatch Group</xmpG:groupName> <xmpG:groupType>0</xmpG:groupType> <xmpG:Colorants> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>White</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>Black</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Red</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Yellow</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Green</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Cyan</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Blue</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Magenta</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=193 G=39 B=45</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=237 G=28 B=36</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=241 G=90 B=36</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=247 G=147 B=30</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>147</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=251 G=176 B=59</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>176</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=252 G=238 B=33</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>238</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=217 G=224 B=33</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>224</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=140 G=198 B=63</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>198</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=57 G=181 B=74</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>181</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=146 B=69</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>146</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=104 B=55</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>104</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=34 G=181 B=115</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>181</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=169 B=157</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>169</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=41 G=171 B=226</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>171</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=113 B=188</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>113</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=46 G=49 B=146</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=27 G=20 B=100</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=102 G=45 B=145</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=147 G=39 B=143</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=158 G=0 B=93</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=212 G=20 B=90</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=237 G=30 B=121</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=199 G=178 B=153</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>178</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=153 G=134 B=117</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>134</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=115 G=99 B=87</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=83 G=71 B=65</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=198 G=156 B=109</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>156</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=166 G=124 B=82</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>124</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=140 G=98 B=57</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=117 G=76 B=36</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=96 G=56 B=19</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=66 G=33 B=11</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=146 G=13 B=19 1</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> </xmpG:Colorants> <rdf:li rdf:parseType=\"Resource\"> <xmpG:groupName>Grays</xmpG:groupName> <xmpG:groupType>1</xmpG:groupType> <xmpG:Colorants> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=0 B=0</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=26 G=26 B=26</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=51 G=51 B=51</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=77 G=77 B=77</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=102 G=102 B=102</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>102</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=128 G=128 B=128</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>128</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=153 G=153 B=153</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>153</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=179 G=179 B=179</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>179</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=204 G=204 B=204</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>204</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=230 G=230 B=230</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>230</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=242 G=242 B=242</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>242</xmpG:green> </xmpG:Colorants> </xmpTPg:SwatchGroups> </rdf:Description> <rdf:Description rdf:about=\"\" <pdf:Producer>Adobe PDF library 9"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "[ /Iccbased 8 0 R ]",
+      "variants": [
+        "[ /ICCBased 8 0 R ]"
+      ],
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    },
+    {
+      "canonical_step": "[/Iccbased 9 0 R] <?Xpacket Begin=\"",
+      "variants": [
+        "[/ICCBased 9 0 R] <?xpacket begin=\" \" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <rdf:Description rdf:about=\"\" <rdf:li xml:lang=\"x-default\">validation-canvas_red copy</rdf:li> </rdf:Description> <rdf:Description rdf:about=\"\" <xmp:CreatorTool>Adobe Illustrator CS5</xmp:CreatorTool> <xmp:CreateDate>2012-04-09T17:38:13-07:00</xmp:CreateDate> <xmp:ModifyDate>2012-04-09T17:38:13-07:00</xmp:ModifyDate> <xmp:MetadataDate>2012-04-09T17:38:13-07:00</xmp:MetadataDate> <xmp:Thumbnails> <rdf:li rdf:parseType=\"Resource\"> <xmpGImg:width>256</xmpGImg:width> <xmpGImg:height>256</xmpGImg:height> <xmpGImg:format>JPEG</xmpGImg:format> </xmp:Thumbnails> </rdf:Description> <rdf:Description rdf:about=\"\" <xmpMM:OriginalDocumentID>uuid:9E3E5C9A8C81DB118734DB58FDDE4BA7</xmpMM:OriginalDocumentID> <xmpMM:DocumentID>xmp"
+      ],
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ],
+      "confidence": 0.72
+    }
+  ],
+  "mappings": [
+    {
+      "original": "[ /ICCBased 8 0 R ]",
+      "mapped_to": "[ /Iccbased 8 0 R ]",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "atm_flow",
+        "file_name": "atm_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "[/ICCBased 9 0 R] <?xpacket begin=\" \" id=\"W5M0MpCehiHzreSzNTczkc9d\"?> <rdf:Description rdf:about=\"\" <rdf:li xml:lang=\"x-default\">validation-canvas_red copy</rdf:li> </rdf:Description> <rdf:Description rdf:about=\"\" <xmp:CreatorTool>Adobe Illustrator CS5</xmp:CreatorTool> <xmp:CreateDate>2012-04-09T17:38:13-07:00</xmp:CreateDate> <xmp:ModifyDate>2012-04-09T17:38:13-07:00</xmp:ModifyDate> <xmp:MetadataDate>2012-04-09T17:38:13-07:00</xmp:MetadataDate> <xmp:Thumbnails> <rdf:li rdf:parseType=\"Resource\"> <xmpGImg:width>256</xmpGImg:width> <xmpGImg:height>256</xmpGImg:height> <xmpGImg:format>JPEG</xmpGImg:format> </xmp:Thumbnails> </rdf:Description> <rdf:Description rdf:about=\"\" <xmpMM:OriginalDocumentID>uuid:9E3E5C9A8C81DB118734DB58FDDE4BA7</xmpMM:OriginalDocumentID> <xmpMM:DocumentID>xmp",
+      "mapped_to": "[/Iccbased 9 0 R] <?Xpacket Begin=\"",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "did:FA7F11740720681188C6C69E712D9A74</xmpMM:DocumentID> <xmpMM:InstanceID>uuid:4be10b28-0bd4-9a4f-8f95-0dd6abf6e212</xmpMM:InstanceID> <xmpMM:RenditionClass>proof:pdf</xmpMM:RenditionClass> <xmpMM:DerivedFrom rdf:parseType=\"Resource\"> <stRef:instanceID>uuid:92ca554a-11cd-734c-9678-0f9a42b935e3</stRef:instanceID> <stRef:documentID>xmp",
+      "mapped_to": "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "did:F87F11740720681188C6C69E712D9A74</stRef:documentID> <stRef:originalDocumentID>uuid:9E3E5C9A8C81DB118734DB58FDDE4BA7</stRef:originalDocumentID> <stRef:renditionClass>proof:pdf</stRef:renditionClass> </xmpMM:DerivedFrom> <xmpMM:History> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp",
+      "mapped_to": "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "iid:F77F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp",
+      "mapped_to": "Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "iid:F87F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> <rdf:li rdf:parseType=\"Resource\"> <stEvt:action>saved</stEvt:action> <stEvt:instanceID>xmp",
+      "mapped_to": "Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "iid:FA7F11740720681188C6C69E712D9A74</stEvt:instanceID> <stEvt:softwareAgent>Adobe Illustrator CS5</stEvt:softwareAgent> </xmpMM:History> </rdf:Description> <rdf:Description rdf:about=\"\" <illustrator:StartupProfile>Basic RGB</illustrator:StartupProfile> </rdf:Description> <rdf:Description rdf:about=\"\" <xmpTPg:NPages>1</xmpTPg:NPages> <xmpTPg:HasVisibleTransparency>False</xmpTPg:HasVisibleTransparency> <xmpTPg:HasVisibleOverprint>False</xmpTPg:HasVisibleOverprint> <xmpTPg:MaxPageSize rdf:parseType=\"Resource\"> <stDim:unit>Points</stDim:unit> </xmpTPg:MaxPageSize> <xmpTPg:PlateNames> </xmpTPg:PlateNames> <xmpTPg:SwatchGroups> <rdf:li rdf:parseType=\"Resource\"> <xmpG:groupName>Default Swatch Group</xmpG:groupName> <xmpG:groupType>0</xmpG:groupType> <xmpG:Colorants> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>White</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>Black</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Red</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Yellow</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Green</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Cyan</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>255</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Blue</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>RGB Magenta</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=193 G=39 B=45</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=237 G=28 B=36</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=241 G=90 B=36</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=247 G=147 B=30</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>147</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=251 G=176 B=59</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>176</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=252 G=238 B=33</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>238</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=217 G=224 B=33</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>224</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=140 G=198 B=63</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>198</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=57 G=181 B=74</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>181</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=146 B=69</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>146</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=104 B=55</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>104</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=34 G=181 B=115</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>181</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=169 B=157</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>169</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=41 G=171 B=226</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>171</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=113 B=188</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>113</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=46 G=49 B=146</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=27 G=20 B=100</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=102 G=45 B=145</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=147 G=39 B=143</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=158 G=0 B=93</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=212 G=20 B=90</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=237 G=30 B=121</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=199 G=178 B=153</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>178</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=153 G=134 B=117</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>134</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=115 G=99 B=87</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=83 G=71 B=65</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=198 G=156 B=109</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>156</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=166 G=124 B=82</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>124</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=140 G=98 B=57</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=117 G=76 B=36</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=96 G=56 B=19</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=66 G=33 B=11</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=146 G=13 B=19 1</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> </xmpG:Colorants> <rdf:li rdf:parseType=\"Resource\"> <xmpG:groupName>Grays</xmpG:groupName> <xmpG:groupType>1</xmpG:groupType> <xmpG:Colorants> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=0 G=0 B=0</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=26 G=26 B=26</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=51 G=51 B=51</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=77 G=77 B=77</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=102 G=102 B=102</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>102</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=128 G=128 B=128</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>128</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=153 G=153 B=153</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>153</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=179 G=179 B=179</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>179</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=204 G=204 B=204</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>204</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=230 G=230 B=230</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>230</xmpG:green> <rdf:li rdf:parseType=\"Resource\"> <xmpG:swatchName>R=242 G=242 B=242</xmpG:swatchName> <xmpG:type>PROCESS</xmpG:type> <xmpG:green>242</xmpG:green> </xmpG:Colorants> </xmpTPg:SwatchGroups> </rdf:Description> <rdf:Description rdf:about=\"\" <pdf:Producer>Adobe PDF library 9",
+      "mapped_to": "Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    },
+    {
+      "original": "90</pdf:Producer> </rdf:Description>",
+      "mapped_to": "90</Pdf:Producer> </Rdf:Description>",
+      "confidence": 0.72,
+      "source": {
+        "document_id": "lockbox_flow",
+        "file_name": "lockbox_flow.pdf",
+        "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+        "page_number": 1,
+        "extraction_method": "strings_pdf_fallback"
+      }
+    }
+  ],
+  "conflicts": [
+    "Low-confidence canonical mapping for step: [ /Iccbased 8 0 R ]",
+    "Low-confidence canonical mapping for step: [/Iccbased 9 0 R] <?Xpacket Begin=\"",
+    "Low-confidence canonical mapping for step: Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+    "Low-confidence canonical mapping for step: Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+    "Low-confidence canonical mapping for step: Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+    "Low-confidence canonical mapping for step: Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+    "Low-confidence canonical mapping for step: Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+    "Low-confidence canonical mapping for step: 90</Pdf:Producer> </Rdf:Description>"
+  ],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations."
+  ]
+}

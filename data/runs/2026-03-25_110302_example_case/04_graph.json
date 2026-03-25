@@ -1,0 +1,312 @@
+{
+  "nodes": [
+    {
+      "id": "90-pdf-producer-rdf-description",
+      "label": "90</Pdf:Producer> </Rdf:Description>",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "did-f87f11740720681188c6c69e712d9a74-stref-documentid-stref-originaldocumentid-uuid-9e3e5c9a8c81db118734db58fdde4ba7-stref-originaldocumentid-stref-renditionclass-proof-pdf-stref-renditionclass-xmpmm-derivedfrom-xmpmm-history-rdf-li",
+      "label": "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "did-fa7f11740720681188c6c69e712d9a74-xmpmm-documentid-xmpmm-instanceid-uuid-4be10b28-0bd4-9a4f-8f95-0dd6abf6e212-xmpmm-instanceid-xmpmm-renditionclass-proof-pdf-xmpmm-renditionclass-xmpmm-derivedfrom-rdf-parsetype-resource-stref-instanceid-uuid-92ca554a-11cd-734c-9678-0f9a42b935e3-stref-instanceid",
+      "label": "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "iid-f77f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource",
+      "label": "Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "iid-f87f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource",
+      "label": "Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "iid-fa7f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-xmpmm-history-rdf-description",
+      "label": "Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "iccbased-8-0-r",
+      "label": "[ /Iccbased 8 0 R ]",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "id": "iccbased-9-0-r-xpacket-begin",
+      "label": "[/Iccbased 9 0 R] <?Xpacket Begin=\"",
+      "lane": "Process",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "90-pdf-producer-rdf-description",
+      "target": "did-f87f11740720681188c6c69e712d9a74-stref-documentid-stref-originaldocumentid-uuid-9e3e5c9a8c81db118734db58fdde4ba7-stref-originaldocumentid-stref-renditionclass-proof-pdf-stref-renditionclass-xmpmm-derivedfrom-xmpmm-history-rdf-li",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "did-f87f11740720681188c6c69e712d9a74-stref-documentid-stref-originaldocumentid-uuid-9e3e5c9a8c81db118734db58fdde4ba7-stref-originaldocumentid-stref-renditionclass-proof-pdf-stref-renditionclass-xmpmm-derivedfrom-xmpmm-history-rdf-li",
+      "target": "did-fa7f11740720681188c6c69e712d9a74-xmpmm-documentid-xmpmm-instanceid-uuid-4be10b28-0bd4-9a4f-8f95-0dd6abf6e212-xmpmm-instanceid-xmpmm-renditionclass-proof-pdf-xmpmm-renditionclass-xmpmm-derivedfrom-rdf-parsetype-resource-stref-instanceid-uuid-92ca554a-11cd-734c-9678-0f9a42b935e3-stref-instanceid",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "did-fa7f11740720681188c6c69e712d9a74-xmpmm-documentid-xmpmm-instanceid-uuid-4be10b28-0bd4-9a4f-8f95-0dd6abf6e212-xmpmm-instanceid-xmpmm-renditionclass-proof-pdf-xmpmm-renditionclass-xmpmm-derivedfrom-rdf-parsetype-resource-stref-instanceid-uuid-92ca554a-11cd-734c-9678-0f9a42b935e3-stref-instanceid",
+      "target": "iid-f77f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "iid-f77f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource",
+      "target": "iid-f87f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "iid-f87f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource",
+      "target": "iid-fa7f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-xmpmm-history-rdf-description",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "iid-fa7f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-xmpmm-history-rdf-description",
+      "target": "iccbased-8-0-r",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    },
+    {
+      "source": "iccbased-8-0-r",
+      "target": "iccbased-9-0-r-xpacket-begin",
+      "label": "",
+      "confidence": 0.72,
+      "sources": [
+        {
+          "document_id": "atm_flow",
+          "file_name": "atm_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        },
+        {
+          "document_id": "lockbox_flow",
+          "file_name": "lockbox_flow.pdf",
+          "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf",
+          "page_number": 1,
+          "extraction_method": "strings_pdf_fallback"
+        }
+      ]
+    }
+  ],
+  "subflows": [
+    {
+      "name": "Process",
+      "steps": [
+        "90</Pdf:Producer> </Rdf:Description>",
+        "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+        "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+        "Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+        "Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+        "Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+        "[ /Iccbased 8 0 R ]",
+        "[/Iccbased 9 0 R] <?Xpacket Begin=\""
+      ]
+    }
+  ],
+  "unresolved_links": [
+    "Some normalized steps have low-confidence mappings and may need manual edge review."
+  ],
+  "paths": [
+    [
+      "90</Pdf:Producer> </Rdf:Description>",
+      "Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li",
+      "Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>",
+      "Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">",
+      "Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>",
+      "[ /Iccbased 8 0 R ]",
+      "[/Iccbased 9 0 R] <?Xpacket Begin=\""
+    ]
+  ],
+  "mermaid": "flowchart TD\n    90-pdf-producer-rdf-description[90</Pdf:Producer> </Rdf:Description>]\n    did-f87f11740720681188c6c69e712d9a74-stref-documentid-stref-originaldocumentid-uuid-9e3e5c9a8c81db118734db58fdde4ba7-stref-originaldocumentid-stref-renditionclass-proof-pdf-stref-renditionclass-xmpmm-derivedfrom-xmpmm-history-rdf-li[Did:F87F11740720681188C6C69E712D9A74</Stref:Documentid> <Stref:Originaldocumentid>Uuid:9E3E5C9A8C81Db118734Db58Fdde4Ba7</Stref:Originaldocumentid> <Stref:Renditionclass>Proof:Pdf</Stref:Renditionclass> </Xmpmm:Derivedfrom> <Xmpmm:History> <Rdf:Li]\n    did-fa7f11740720681188c6c69e712d9a74-xmpmm-documentid-xmpmm-instanceid-uuid-4be10b28-0bd4-9a4f-8f95-0dd6abf6e212-xmpmm-instanceid-xmpmm-renditionclass-proof-pdf-xmpmm-renditionclass-xmpmm-derivedfrom-rdf-parsetype-resource-stref-instanceid-uuid-92ca554a-11cd-734c-9678-0f9a42b935e3-stref-instanceid[Did:Fa7F11740720681188C6C69E712D9A74</Xmpmm:Documentid> <Xmpmm:Instanceid>Uuid:4Be10B28-0Bd4-9A4F-8F95-0Dd6Abf6E212</Xmpmm:Instanceid> <Xmpmm:Renditionclass>Proof:Pdf</Xmpmm:Renditionclass> <Xmpmm:Derivedfrom Rdf:Parsetype=\"Resource\"> <Stref:Instanceid>Uuid:92Ca554A-11Cd-734C-9678-0F9A42B935E3</Stref:Instanceid>]\n    iid-f77f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource[Iid:F77F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">]\n    iid-f87f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource[Iid:F87F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> <Rdf:Li Rdf:Parsetype=\"Resource\">]\n    iid-fa7f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-xmpmm-history-rdf-description[Iid:Fa7F11740720681188C6C69E712D9A74</Stevt:Instanceid> <Stevt:Softwareagent>Adobe Illustrator Cs5</Stevt:Softwareagent> </Xmpmm:History> </Rdf:Description>]\n    iccbased-8-0-r[[ /Iccbased 8 0 R ]]\n    iccbased-9-0-r-xpacket-begin[[/Iccbased 9 0 R] <?Xpacket Begin=\"]\n    90-pdf-producer-rdf-description --> did-f87f11740720681188c6c69e712d9a74-stref-documentid-stref-originaldocumentid-uuid-9e3e5c9a8c81db118734db58fdde4ba7-stref-originaldocumentid-stref-renditionclass-proof-pdf-stref-renditionclass-xmpmm-derivedfrom-xmpmm-history-rdf-li\n    did-f87f11740720681188c6c69e712d9a74-stref-documentid-stref-originaldocumentid-uuid-9e3e5c9a8c81db118734db58fdde4ba7-stref-originaldocumentid-stref-renditionclass-proof-pdf-stref-renditionclass-xmpmm-derivedfrom-xmpmm-history-rdf-li --> did-fa7f11740720681188c6c69e712d9a74-xmpmm-documentid-xmpmm-instanceid-uuid-4be10b28-0bd4-9a4f-8f95-0dd6abf6e212-xmpmm-instanceid-xmpmm-renditionclass-proof-pdf-xmpmm-renditionclass-xmpmm-derivedfrom-rdf-parsetype-resource-stref-instanceid-uuid-92ca554a-11cd-734c-9678-0f9a42b935e3-stref-instanceid\n    did-fa7f11740720681188c6c69e712d9a74-xmpmm-documentid-xmpmm-instanceid-uuid-4be10b28-0bd4-9a4f-8f95-0dd6abf6e212-xmpmm-instanceid-xmpmm-renditionclass-proof-pdf-xmpmm-renditionclass-xmpmm-derivedfrom-rdf-parsetype-resource-stref-instanceid-uuid-92ca554a-11cd-734c-9678-0f9a42b935e3-stref-instanceid --> iid-f77f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource\n    iid-f77f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource --> iid-f87f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource\n    iid-f87f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-rdf-li-rdf-parsetype-resource --> iid-fa7f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-xmpmm-history-rdf-description\n    iid-fa7f11740720681188c6c69e712d9a74-stevt-instanceid-stevt-softwareagent-adobe-illustrator-cs5-stevt-softwareagent-xmpmm-history-rdf-description --> iccbased-8-0-r\n    iccbased-8-0-r --> iccbased-9-0-r-xpacket-begin",
+  "explanation": "The workflow appears to start with 90</Pdf:Producer> </Rdf:Description> and move through 8 normalized stages. Detected subflows include Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review."
+}

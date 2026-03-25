@@ -1,0 +1,51 @@
+{
+  "workflow_set_id": "docs",
+  "input_folder": "/Users/karanakatle/ai-workflow-analyzer/docs",
+  "documents": [
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "file_name": "078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG",
+      "page_count": 1,
+      "detected_type": "image",
+      "source_kind": "image",
+      "ingestion_timestamp": "2026-03-25T05:56:09.803857+00:00",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_type": "unknown"
+        }
+      ]
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "file_name": "2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG",
+      "page_count": 1,
+      "detected_type": "image",
+      "source_kind": "image",
+      "ingestion_timestamp": "2026-03-25T05:56:09.803857+00:00",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_type": "unknown"
+        }
+      ]
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "file_name": "C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG",
+      "page_count": 1,
+      "detected_type": "image",
+      "source_kind": "image",
+      "ingestion_timestamp": "2026-03-25T05:56:09.803857+00:00",
+      "pages": [
+        {
+          "page_number": 1,
+          "page_type": "unknown"
+        }
+      ]
+    }
+  ]
+}

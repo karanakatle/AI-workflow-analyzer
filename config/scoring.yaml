@@ -1,0 +1,10 @@
+weights:
+  roi: 0.35
+  ease: 0.2
+  risk: 0.25
+  confidence: 0.2
+categories:
+  easy_high_roi_low_risk: "Easy + High ROI + Low Risk"
+  hard_high_roi_low_risk: "Hard + High ROI + Low Risk"
+  high_risk: "High Risk"
+

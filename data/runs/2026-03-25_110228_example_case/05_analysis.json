@@ -1,0 +1,35 @@
+{
+  "system_overview": "The workflow appears to start with 0]/Contents 8 0 R/Cropbox[0 and move through 8 normalized stages. Detected subflows include Process. Needs review: Some normalized steps have low-confidence mappings and may need manual edge review.",
+  "key_stages": [
+    "0]/Contents 8 0 R/Cropbox[0",
+    "0]/Mediabox[0",
+    "0]/Parent 1 0 R/Resources<</Colorspace<</Cs0 7 0",
+    "4 0 Obj << /Length 5",
+    "4 0 Obj <</Linearized 1/L 49517/O",
+    "4 \\(Build 19E266\\) Quartz Pdfcontext) /Creationdate",
+    "4541 377",
+    "548]/Bleedbox[0"
+  ],
+  "bottlenecks": [
+    "Source-document ambiguity may hide undocumented work or unclear handoffs.",
+    "Volume or effort table data is present and should be compared against the flow for hidden bottlenecks."
+  ],
+  "duplicate_activities": [],
+  "manual_intervention_points": [],
+  "risk_touchpoints": [],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations.",
+    "Where source extraction quality was limited, the prototype preferred marking ambiguity over guessing."
+  ],
+  "inconsistencies": [
+    "Low-confidence canonical mapping for step: 4 0 Obj << /Length 5",
+    "Low-confidence canonical mapping for step: 4 \\(Build 19E266\\) Quartz Pdfcontext) /Creationdate",
+    "Low-confidence canonical mapping for step: 4 0 Obj <</Linearized 1/L 49517/O",
+    "Low-confidence canonical mapping for step: 4541 377",
+    "Low-confidence canonical mapping for step: 548]/Bleedbox[0",
+    "Low-confidence canonical mapping for step: 0]/Contents 8 0 R/Cropbox[0",
+    "Low-confidence canonical mapping for step: 0]/Mediabox[0",
+    "Low-confidence canonical mapping for step: 0]/Parent 1 0 R/Resources<</Colorspace<</Cs0 7 0",
+    "Some normalized steps have low-confidence mappings and may need manual edge review."
+  ]
+}

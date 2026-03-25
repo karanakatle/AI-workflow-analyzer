@@ -1,0 +1,40 @@
+{
+  "text_blocks": [],
+  "tables": [],
+  "entities": {
+    "systems": [],
+    "actions": [],
+    "channels": [],
+    "objects": []
+  },
+  "low_confidence_items": [
+    {
+      "document_id": "078282E6-6464-4372-8DC1-CE84FC728310",
+      "page_number": 1,
+      "issue_type": "empty_page_extraction",
+      "text": "No readable text extracted from page.",
+      "confidence": 0.15,
+      "suggested_action": "Review page manually or check OCR quality.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/078282E6-6464-4372-8DC1-CE84FC728310.JPG"
+    },
+    {
+      "document_id": "2B891783-73A2-492A-91CF-557B1D8B3DF2",
+      "page_number": 1,
+      "issue_type": "empty_page_extraction",
+      "text": "No readable text extracted from page.",
+      "confidence": 0.15,
+      "suggested_action": "Review page manually or check OCR quality.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/2B891783-73A2-492A-91CF-557B1D8B3DF2.JPG"
+    },
+    {
+      "document_id": "C74CEA0A-B21B-4975-B55F-1415C5BA159F",
+      "page_number": 1,
+      "issue_type": "empty_page_extraction",
+      "text": "No readable text extracted from page.",
+      "confidence": 0.15,
+      "suggested_action": "Review page manually or check OCR quality.",
+      "source_path": "/Users/karanakatle/ai-workflow-analyzer/docs/C74CEA0A-B21B-4975-B55F-1415C5BA159F.JPG"
+    }
+  ],
+  "extraction_notes": []
+}

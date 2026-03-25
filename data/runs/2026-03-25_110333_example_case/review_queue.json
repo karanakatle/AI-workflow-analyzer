@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "atm_flow",
+    "page_number": 1,
+    "issue_type": "low_confidence_text",
+    "text": "[ /ICCBased 8 0 R ]",
+    "confidence": 0.43,
+    "suggested_action": "Confirm wording before using it in workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/atm_flow.pdf"
+  },
+  {
+    "document_id": "lockbox_flow",
+    "page_number": 1,
+    "issue_type": "metadata_heavy_extraction",
+    "text": "Extracted content appears to be PDF metadata rather than business workflow text.",
+    "confidence": 0.2,
+    "suggested_action": "Use a richer PDF text/OCR tool or review the source manually before workflow reconstruction.",
+    "source_path": "/Users/karanakatle/ai-workflow-analyzer/data/inputs/example_case/lockbox_flow.pdf"
+  }
+]

@@ -1,0 +1,24 @@
+flowchart TD
+    atm[ATM]
+    this-only-covers-customer-using-chase[This Only Covers Customer Using Chase]
+    card-or-mobile-version-of-debit[Card (Or Mobile Version Of Debit]
+    don-t-have-deposit-option-displayed[— Don'T Have ‘Deposit’ Option Displayed]
+    navigate-menu-insert-checks-validates[© Navigate Menu Insert Checks Validates]
+    i-customer-selects-the-choice[I, Customer Selects The Choice :]
+    vy-le-customer-enters-pin-to[Vy) Le Customer Enters Pin To]
+    validates-the-identity-selecting[— ' Validates The Identity Selecting]
+    pa-ar-ss-os-mote-captures[Pa Ar Ss Os Mote: Captures]
+    platform-i-e-s-wperformsthe-0[Platform) I.E. S/Wperformsthe | | 0]
+    7-aie-payment-float[7 Aie Payment Float :]
+    an-ss-ep-ee-a-acti[An Ss Ep Ee A Acti]
+    atm --> this-only-covers-customer-using-chase
+    this-only-covers-customer-using-chase --> card-or-mobile-version-of-debit
+    card-or-mobile-version-of-debit --> don-t-have-deposit-option-displayed
+    don-t-have-deposit-option-displayed --> navigate-menu-insert-checks-validates
+    navigate-menu-insert-checks-validates --> i-customer-selects-the-choice
+    i-customer-selects-the-choice --> vy-le-customer-enters-pin-to
+    vy-le-customer-enters-pin-to --> validates-the-identity-selecting
+    validates-the-identity-selecting --> pa-ar-ss-os-mote-captures
+    pa-ar-ss-os-mote-captures --> platform-i-e-s-wperformsthe-0
+    platform-i-e-s-wperformsthe-0 --> 7-aie-payment-float
+    7-aie-payment-float --> an-ss-ep-ee-a-acti

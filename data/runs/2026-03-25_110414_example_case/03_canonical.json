@@ -1,0 +1,14 @@
+{
+  "canonical_entities": {
+    "systems": [],
+    "actions": [],
+    "channels": [],
+    "objects": []
+  },
+  "canonical_steps": [],
+  "mappings": [],
+  "conflicts": [],
+  "assumptions": [
+    "Canonical mappings are rule-based in v1 and may require human review for domain-specific abbreviations."
+  ]
+}

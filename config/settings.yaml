@@ -1,0 +1,27 @@
+run_output_root: data/runs
+review_confidence_threshold: 0.8
+text_confidence_threshold: 0.78
+flow_confidence_threshold: 0.92
+max_summary_steps: 12
+manual_keywords:
+  - manual
+  - review
+  - validate
+  - verification
+  - repair
+  - reconcile
+  - approval
+  - exception
+  - queue
+  - post
+  - quality
+risk_keywords:
+  - fraud
+  - compliance
+  - regulatory
+  - financial
+  - posting
+  - settlement
+  - clearing
+  - reputation
+
